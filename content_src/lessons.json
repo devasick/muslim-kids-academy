@@ -1,0 +1,2801 @@
+{
+ "_about": "Hand-written kid lessons (drafts for scholar review). Quotes are NOT typed here: each quote names a Quran verse or Hisn al-Muslim entry and tool/build_lessons.py copies the exact text.",
+ "lessons": [
+  {
+   "id": "five_pillars",
+   "module": "islam",
+   "emoji": "🕌",
+   "title": {
+    "en": "The Five Pillars of Islam",
+    "ar": "أركان الإسلام الخمسة"
+   },
+   "pages": [
+    {
+     "emoji": "🏛️",
+     "title": {
+      "en": "Like a strong building",
+      "ar": "مثل بناء قوي"
+     },
+     "body": {
+      "en": "A building stands on strong pillars. Islam stands on five pillars that every Muslim learns and does.",
+      "ar": "يقوم البناء على أعمدة قوية، والإسلام يقوم على خمسة أركان يتعلمها كل مسلم ويعمل بها."
+     }
+    },
+    {
+     "emoji": "☝️",
+     "title": {
+      "en": "1. Shahadah",
+      "ar": "١. الشهادتان"
+     },
+     "body": {
+      "en": "Believing and saying that there is no god but Allah, and that Muhammad ﷺ is the Messenger of Allah.",
+      "ar": "أن نؤمن ونقول: لا إله إلا الله، وأن محمدًا ﷺ رسول الله."
+     }
+    },
+    {
+     "emoji": "🕋",
+     "title": {
+      "en": "2. Salah",
+      "ar": "٢. الصلاة"
+     },
+     "body": {
+      "en": "Praying five times every day.",
+      "ar": "أن نصلي خمس مرات كل يوم."
+     },
+     "quote": {
+      "quran": "2:43"
+     }
+    },
+    {
+     "emoji": "🤲",
+     "title": {
+      "en": "3. Zakah",
+      "ar": "٣. الزكاة"
+     },
+     "body": {
+      "en": "Grown-ups who have enough money give a part of it every year to people in need.",
+      "ar": "الكبار الذين عندهم مال كافٍ يعطون جزءًا منه كل عام للمحتاجين."
+     }
+    },
+    {
+     "emoji": "🌙",
+     "title": {
+      "en": "4. Sawm",
+      "ar": "٤. الصوم"
+     },
+     "body": {
+      "en": "Fasting in the month of Ramadan, from dawn until sunset.",
+      "ar": "صيام شهر رمضان من الفجر حتى غروب الشمس."
+     }
+    },
+    {
+     "emoji": "🧭",
+     "title": {
+      "en": "5. Hajj",
+      "ar": "٥. الحج"
+     },
+     "body": {
+      "en": "Visiting the Kaaba in Makkah for Hajj once in a lifetime, for those who are able.",
+      "ar": "زيارة الكعبة في مكة للحج مرة في العمر لمن استطاع."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "How many pillars does Islam have?",
+      "ar": "كم عدد أركان الإسلام؟"
+     },
+     "options": [
+      {
+       "en": "5",
+       "ar": "٥"
+      },
+      {
+       "en": "3",
+       "ar": "٣"
+      },
+      {
+       "en": "10",
+       "ar": "١٠"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "How many times do Muslims pray each day?",
+      "ar": "كم مرة يصلي المسلم في اليوم؟"
+     },
+     "options": [
+      {
+       "en": "5 times",
+       "ar": "٥ مرات"
+      },
+      {
+       "en": "2 times",
+       "ar": "مرتين"
+      },
+      {
+       "en": "7 times",
+       "ar": "٧ مرات"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "In which month do Muslims fast?",
+      "ar": "في أي شهر يصوم المسلمون؟"
+     },
+     "options": [
+      {
+       "en": "Ramadan",
+       "ar": "رمضان"
+      },
+      {
+       "en": "Shawwal",
+       "ar": "شوال"
+      },
+      {
+       "en": "Muharram",
+       "ar": "محرم"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "six_pillars_iman",
+   "module": "islam",
+   "emoji": "💚",
+   "title": {
+    "en": "The Six Pillars of Faith",
+    "ar": "أركان الإيمان الستة"
+   },
+   "pages": [
+    {
+     "emoji": "💚",
+     "title": {
+      "en": "What is iman?",
+      "ar": "ما هو الإيمان؟"
+     },
+     "body": {
+      "en": "Iman means believing in your heart. A Muslim believes in six things.",
+      "ar": "الإيمان هو التصديق بالقلب. والمسلم يؤمن بستة أمور."
+     }
+    },
+    {
+     "emoji": "☝️",
+     "title": {
+      "en": "Allah",
+      "ar": "الإيمان بالله"
+     },
+     "body": {
+      "en": "We believe in Allah, the One who created everything.",
+      "ar": "نؤمن بالله الواحد الذي خلق كل شيء."
+     }
+    },
+    {
+     "emoji": "✨",
+     "title": {
+      "en": "The angels",
+      "ar": "الملائكة"
+     },
+     "body": {
+      "en": "Allah created angels from light. They always obey Allah. We cannot see them.",
+      "ar": "خلق الله الملائكة من نور، وهم يطيعون الله دائمًا، ونحن لا نراهم."
+     }
+    },
+    {
+     "emoji": "📚",
+     "title": {
+      "en": "The books",
+      "ar": "الكتب"
+     },
+     "body": {
+      "en": "Allah sent books to guide people. The last book is the Quran.",
+      "ar": "أنزل الله كتبًا لهداية الناس، وآخرها القرآن الكريم."
+     }
+    },
+    {
+     "emoji": "🌟",
+     "title": {
+      "en": "The messengers",
+      "ar": "الرسل"
+     },
+     "body": {
+      "en": "Allah sent prophets and messengers to teach people. The last one is Prophet Muhammad ﷺ.",
+      "ar": "أرسل الله الأنبياء والرسل ليعلموا الناس، وآخرهم نبينا محمد ﷺ."
+     }
+    },
+    {
+     "emoji": "🌅",
+     "title": {
+      "en": "The Last Day",
+      "ar": "اليوم الآخر"
+     },
+     "body": {
+      "en": "One day this world will end, and everyone will be rewarded for the good they did.",
+      "ar": "سينتهي هذا العالم يومًا، وسيُجزى كل إنسان على ما عمل من خير."
+     }
+    },
+    {
+     "emoji": "🗺️",
+     "title": {
+      "en": "Qadar",
+      "ar": "القدر"
+     },
+     "body": {
+      "en": "We believe that everything happens by Allah's knowledge and will.",
+      "ar": "نؤمن أن كل شيء يحدث بعلم الله ومشيئته."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "How many pillars of faith are there?",
+      "ar": "كم عدد أركان الإيمان؟"
+     },
+     "options": [
+      {
+       "en": "6",
+       "ar": "٦"
+      },
+      {
+       "en": "5",
+       "ar": "٥"
+      },
+      {
+       "en": "4",
+       "ar": "٤"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What is the last book Allah sent?",
+      "ar": "ما آخر كتاب أنزله الله؟"
+     },
+     "options": [
+      {
+       "en": "The Quran",
+       "ar": "القرآن الكريم"
+      },
+      {
+       "en": "A story book",
+       "ar": "كتاب قصص"
+      },
+      {
+       "en": "A school book",
+       "ar": "كتاب المدرسة"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Angels were created from…",
+      "ar": "خُلقت الملائكة من…"
+     },
+     "options": [
+      {
+       "en": "Light",
+       "ar": "نور"
+      },
+      {
+       "en": "Water",
+       "ar": "ماء"
+      },
+      {
+       "en": "Sand",
+       "ar": "رمل"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "allah_creator",
+   "module": "islam",
+   "emoji": "🌍",
+   "title": {
+    "en": "Allah, our Creator",
+    "ar": "الله خالقنا"
+   },
+   "pages": [
+    {
+     "emoji": "🌍",
+     "title": {
+      "en": "Who made everything?",
+      "ar": "من خلق كل شيء؟"
+     },
+     "body": {
+      "en": "Allah created the sky, the earth, the sea, the animals and you!",
+      "ar": "الله خلق السماء والأرض والبحر والحيوانات وخلقك أنت!"
+     }
+    },
+    {
+     "emoji": "☝️",
+     "title": {
+      "en": "Allah is One",
+      "ar": "الله واحد"
+     },
+     "body": {
+      "en": "Allah is One. Nothing is like Him, and we cannot imagine how He looks.",
+      "ar": "الله واحد لا شريك له، ليس كمثله شيء."
+     },
+     "quote": {
+      "quran": "112:1"
+     }
+    },
+    {
+     "emoji": "💗",
+     "title": {
+      "en": "Allah loves to forgive",
+      "ar": "الله يحب العفو"
+     },
+     "body": {
+      "en": "Allah is the Most Merciful. When we make a mistake, we say sorry to Allah and try to do better.",
+      "ar": "الله أرحم الراحمين، وإذا أخطأنا نستغفر الله ونحاول أن نكون أفضل."
+     }
+    },
+    {
+     "emoji": "🙏",
+     "title": {
+      "en": "Saying thank you to Allah",
+      "ar": "نشكر الله"
+     },
+     "body": {
+      "en": "We thank Allah for our food, family and everything by saying Alhamdulillah.",
+      "ar": "نشكر الله على الطعام والأسرة وكل النعم بقولنا: الحمد لله."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "Who created the sky and the earth?",
+      "ar": "من خلق السماء والأرض؟"
+     },
+     "options": [
+      {
+       "en": "Allah",
+       "ar": "الله"
+      },
+      {
+       "en": "People",
+       "ar": "الناس"
+      },
+      {
+       "en": "Nobody",
+       "ar": "لا أحد"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What do we say to thank Allah?",
+      "ar": "ماذا نقول لنشكر الله؟"
+     },
+     "options": [
+      {
+       "en": "Alhamdulillah",
+       "ar": "الحمد لله"
+      },
+      {
+       "en": "Goodbye",
+       "ar": "مع السلامة"
+      },
+      {
+       "en": "Hello",
+       "ar": "مرحبًا"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "How many gods are there?",
+      "ar": "كم إلهًا هناك؟"
+     },
+     "options": [
+      {
+       "en": "Only One: Allah",
+       "ar": "إله واحد هو الله"
+      },
+      {
+       "en": "Two",
+       "ar": "اثنان"
+      },
+      {
+       "en": "Many",
+       "ar": "كثير"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "prophets",
+   "module": "islam",
+   "emoji": "🌟",
+   "title": {
+    "en": "The Prophets",
+    "ar": "الأنبياء"
+   },
+   "pages": [
+    {
+     "emoji": "🌟",
+     "title": {
+      "en": "Teachers sent by Allah",
+      "ar": "معلمون أرسلهم الله"
+     },
+     "body": {
+      "en": "Allah sent prophets to teach people to worship Him alone and to be good.",
+      "ar": "أرسل الله الأنبياء ليعلموا الناس عبادة الله وحده وفعل الخير."
+     }
+    },
+    {
+     "emoji": "📜",
+     "title": {
+      "en": "Some of their names",
+      "ar": "بعض أسمائهم"
+     },
+     "body": {
+      "en": "Adam, Nuh, Ibrahim, Musa, Isa and Muhammad, peace be upon them, are some of the prophets.",
+      "ar": "آدم ونوح وإبراهيم وموسى وعيسى ومحمد عليهم السلام من الأنبياء."
+     }
+    },
+    {
+     "emoji": "💚",
+     "title": {
+      "en": "The last prophet",
+      "ar": "خاتم الأنبياء"
+     },
+     "body": {
+      "en": "Muhammad ﷺ is the last prophet. When we say his name, we say ﷺ: peace and blessings be upon him.",
+      "ar": "محمد ﷺ خاتم الأنبياء، وإذا ذكرنا اسمه نقول: صلى الله عليه وسلم."
+     },
+     "quote": {
+      "quran": "33:40"
+     }
+    },
+    {
+     "emoji": "🚫",
+     "title": {
+      "en": "We respect them",
+      "ar": "نحترمهم"
+     },
+     "body": {
+      "en": "We love and respect all the prophets. We never draw pictures of them.",
+      "ar": "نحب الأنبياء جميعًا ونحترمهم، ولا نرسم صورهم."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "Who is the last prophet?",
+      "ar": "من خاتم الأنبياء؟"
+     },
+     "options": [
+      {
+       "en": "Muhammad ﷺ",
+       "ar": "محمد ﷺ"
+      },
+      {
+       "en": "Adam",
+       "ar": "آدم"
+      },
+      {
+       "en": "Nuh",
+       "ar": "نوح"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Why did Allah send prophets?",
+      "ar": "لماذا أرسل الله الأنبياء؟"
+     },
+     "options": [
+      {
+       "en": "To teach people",
+       "ar": "ليعلموا الناس"
+      },
+      {
+       "en": "To play games",
+       "ar": "ليلعبوا"
+      },
+      {
+       "en": "To build cars",
+       "ar": "ليصنعوا السيارات"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Who was the first prophet?",
+      "ar": "من أول الأنبياء؟"
+     },
+     "options": [
+      {
+       "en": "Adam",
+       "ar": "آدم"
+      },
+      {
+       "en": "Musa",
+       "ar": "موسى"
+      },
+      {
+       "en": "Isa",
+       "ar": "عيسى"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "why_wudu",
+   "module": "wudu",
+   "emoji": "💧",
+   "title": {
+    "en": "Why we make wudu",
+    "ar": "لماذا نتوضأ؟"
+   },
+   "pages": [
+    {
+     "emoji": "💧",
+     "title": {
+      "en": "Clean for Salah",
+      "ar": "طهارة للصلاة"
+     },
+     "body": {
+      "en": "Before we pray, we wash parts of our body in a special way. This is called wudu.",
+      "ar": "قبل أن نصلي نغسل أعضاء من جسمنا بطريقة خاصة، وهذا هو الوضوء."
+     },
+     "quote": {
+      "quran": "5:6",
+      "words": [
+       0,
+       17
+      ],
+      "en": "O you who have believed, when you rise to [perform] prayer, wash your faces and your forearms to the elbows and wipe over your heads and wash your feet to the ankles"
+     }
+    },
+    {
+     "emoji": "🫧",
+     "title": {
+      "en": "Clean water",
+      "ar": "ماء طاهر"
+     },
+     "body": {
+      "en": "We use clean water and try not to waste it.",
+      "ar": "نستعمل ماءً طاهرًا ولا نسرف فيه."
+     }
+    },
+    {
+     "emoji": "✨",
+     "title": {
+      "en": "Clean and fresh",
+      "ar": "نظيف ونشيط"
+     },
+     "body": {
+      "en": "Wudu keeps us clean and ready to stand in front of Allah.",
+      "ar": "الوضوء يجعلنا أنقياء ومستعدين للوقوف بين يدي الله."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "When do we make wudu?",
+      "ar": "متى نتوضأ؟"
+     },
+     "options": [
+      {
+       "en": "Before Salah",
+       "ar": "قبل الصلاة"
+      },
+      {
+       "en": "Before playing",
+       "ar": "قبل اللعب"
+      },
+      {
+       "en": "After dinner only",
+       "ar": "بعد العشاء فقط"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What do we use for wudu?",
+      "ar": "ماذا نستعمل للوضوء؟"
+     },
+     "options": [
+      {
+       "en": "Clean water",
+       "ar": "ماء طاهر"
+      },
+      {
+       "en": "Juice",
+       "ar": "عصير"
+      },
+      {
+       "en": "Milk",
+       "ar": "حليب"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Should we waste water?",
+      "ar": "هل نسرف في الماء؟"
+     },
+     "options": [
+      {
+       "en": "No",
+       "ar": "لا"
+      },
+      {
+       "en": "Yes",
+       "ar": "نعم"
+      },
+      {
+       "en": "Sometimes",
+       "ar": "أحيانًا"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "wudu_steps",
+   "module": "wudu",
+   "emoji": "🚰",
+   "steps": true,
+   "title": {
+    "en": "Wudu step by step",
+    "ar": "خطوات الوضوء"
+   },
+   "pages": [
+    {
+     "emoji": "💭",
+     "title": {
+      "en": "Intention and Bismillah",
+      "ar": "النية والتسمية"
+     },
+     "body": {
+      "en": "Intend in your heart that you are making wudu, and say Bismillah.",
+      "ar": "انوِ في قلبك أنك تتوضأ، وقل: بسم الله."
+     },
+     "quote": {
+      "hisn": [
+       8,
+       0
+      ],
+      "ar": "بِسْمِ اللَّهِ",
+      "en": "In the name of Allah."
+     }
+    },
+    {
+     "emoji": "🙌",
+     "title": {
+      "en": "Wash your hands",
+      "ar": "اغسل يديك"
+     },
+     "body": {
+      "en": "Wash both hands up to the wrists, three times.",
+      "ar": "اغسل كفيك ثلاث مرات."
+     }
+    },
+    {
+     "emoji": "👄",
+     "title": {
+      "en": "Rinse your mouth",
+      "ar": "تمضمض"
+     },
+     "body": {
+      "en": "Rinse your mouth with water, three times.",
+      "ar": "ضع الماء في فمك وحرّكه ثم أخرجه، ثلاث مرات."
+     }
+    },
+    {
+     "emoji": "👃",
+     "title": {
+      "en": "Clean your nose",
+      "ar": "استنشق"
+     },
+     "body": {
+      "en": "Gently breathe water into your nose and blow it out, three times.",
+      "ar": "أدخل الماء إلى أنفك برفق ثم أخرجه، ثلاث مرات."
+     }
+    },
+    {
+     "emoji": "😊",
+     "title": {
+      "en": "Wash your face",
+      "ar": "اغسل وجهك"
+     },
+     "body": {
+      "en": "Wash your whole face, from your forehead to your chin and from ear to ear, three times.",
+      "ar": "اغسل وجهك كله من منابت الشعر إلى الذقن ومن الأذن إلى الأذن، ثلاث مرات."
+     }
+    },
+    {
+     "emoji": "💪",
+     "title": {
+      "en": "Wash your arms",
+      "ar": "اغسل ذراعيك"
+     },
+     "body": {
+      "en": "Wash your right arm up to and including the elbow, then the left, three times each.",
+      "ar": "اغسل يدك اليمنى إلى المرفق ثم اليسرى، ثلاث مرات."
+     }
+    },
+    {
+     "emoji": "💆",
+     "title": {
+      "en": "Wipe your head and ears",
+      "ar": "امسح رأسك وأذنيك"
+     },
+     "body": {
+      "en": "Wipe over your head with wet hands, then wipe your ears. Ask your teacher how your family does this step.",
+      "ar": "امسح رأسك بيديك المبللتين ثم امسح أذنيك. واسأل معلمك عن طريقة أسرتك في هذه الخطوة."
+     }
+    },
+    {
+     "emoji": "🦶",
+     "title": {
+      "en": "Wash your feet",
+      "ar": "اغسل قدميك"
+     },
+     "body": {
+      "en": "Wash your right foot up to and including the ankle, then the left, three times each.",
+      "ar": "اغسل رجلك اليمنى إلى الكعبين ثم اليسرى، ثلاث مرات."
+     }
+    },
+    {
+     "emoji": "🤲",
+     "title": {
+      "en": "The dua after wudu",
+      "ar": "الدعاء بعد الوضوء"
+     },
+     "body": {
+      "en": "When you finish, say the dua after wudu. You can learn it in Daily Duas.",
+      "ar": "عندما تنتهي قل دعاء ما بعد الوضوء، وتجده في الأدعية اليومية."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "What do we wash first in wudu?",
+      "ar": "ماذا نغسل أولًا في الوضوء؟"
+     },
+     "options": [
+      {
+       "en": "Hands",
+       "ar": "الكفين"
+      },
+      {
+       "en": "Feet",
+       "ar": "القدمين"
+      },
+      {
+       "en": "Hair",
+       "ar": "الشعر"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Which side do we start with for arms and feet?",
+      "ar": "بأي جهة نبدأ في اليدين والرجلين؟"
+     },
+     "options": [
+      {
+       "en": "Right",
+       "ar": "اليمين"
+      },
+      {
+       "en": "Left",
+       "ar": "اليسار"
+      },
+      {
+       "en": "It does not matter",
+       "ar": "لا يهم"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What is the last step of wudu?",
+      "ar": "ما آخر خطوة في الوضوء؟"
+     },
+     "options": [
+      {
+       "en": "Washing the feet",
+       "ar": "غسل القدمين"
+      },
+      {
+       "en": "Washing the face",
+       "ar": "غسل الوجه"
+      },
+      {
+       "en": "Rinsing the mouth",
+       "ar": "المضمضة"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "wudu_breaks",
+   "module": "wudu",
+   "emoji": "🔄",
+   "title": {
+    "en": "When to make wudu again",
+    "ar": "متى نعيد الوضوء؟"
+   },
+   "pages": [
+    {
+     "emoji": "🔄",
+     "title": {
+      "en": "Wudu can end",
+      "ar": "الوضوء ينتقض"
+     },
+     "body": {
+      "en": "Some things end our wudu. Then we make wudu again before praying.",
+      "ar": "بعض الأشياء تنقض الوضوء، فنتوضأ من جديد قبل الصلاة."
+     }
+    },
+    {
+     "emoji": "🚽",
+     "title": {
+      "en": "Using the toilet",
+      "ar": "قضاء الحاجة"
+     },
+     "body": {
+      "en": "Going to the toilet ends wudu.",
+      "ar": "قضاء الحاجة ينقض الوضوء."
+     }
+    },
+    {
+     "emoji": "💨",
+     "title": {
+      "en": "Passing wind",
+      "ar": "خروج الريح"
+     },
+     "body": {
+      "en": "Passing wind ends wudu.",
+      "ar": "خروج الريح ينقض الوضوء."
+     }
+    },
+    {
+     "emoji": "😴",
+     "title": {
+      "en": "Deep sleep",
+      "ar": "النوم العميق"
+     },
+     "body": {
+      "en": "Falling into a deep sleep ends wudu.",
+      "ar": "النوم العميق ينقض الوضوء."
+     }
+    },
+    {
+     "emoji": "🧑‍🏫",
+     "title": {
+      "en": "Ask your teacher",
+      "ar": "اسأل معلمك"
+     },
+     "body": {
+      "en": "There are a few more rules you will learn when you are older. Ask your parents or teacher.",
+      "ar": "هناك أحكام أخرى ستتعلمها عندما تكبر، فاسأل والديك أو معلمك."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "Does going to the toilet end wudu?",
+      "ar": "هل قضاء الحاجة ينقض الوضوء؟"
+     },
+     "options": [
+      {
+       "en": "Yes",
+       "ar": "نعم"
+      },
+      {
+       "en": "No",
+       "ar": "لا"
+      },
+      {
+       "en": "Only at night",
+       "ar": "في الليل فقط"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Does drinking water end wudu?",
+      "ar": "هل شرب الماء ينقض الوضوء؟"
+     },
+     "options": [
+      {
+       "en": "No",
+       "ar": "لا"
+      },
+      {
+       "en": "Yes",
+       "ar": "نعم"
+      },
+      {
+       "en": "Only cold water",
+       "ar": "الماء البارد فقط"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What do we do if our wudu ends before Salah?",
+      "ar": "ماذا نفعل إذا انتقض وضوؤنا قبل الصلاة؟"
+     },
+     "options": [
+      {
+       "en": "Make wudu again",
+       "ar": "نتوضأ من جديد"
+      },
+      {
+       "en": "Pray anyway",
+       "ar": "نصلي هكذا"
+      },
+      {
+       "en": "Skip Salah",
+       "ar": "نترك الصلاة"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "five_prayers",
+   "module": "salah",
+   "emoji": "🕰️",
+   "title": {
+    "en": "The five daily prayers",
+    "ar": "الصلوات الخمس"
+   },
+   "pages": [
+    {
+     "emoji": "🌄",
+     "title": {
+      "en": "Fajr",
+      "ar": "الفجر"
+     },
+     "body": {
+      "en": "Fajr is prayed at dawn, before sunrise. It has 2 rak'ahs.",
+      "ar": "صلاة الفجر عند الفجر قبل طلوع الشمس، وهي ركعتان."
+     }
+    },
+    {
+     "emoji": "☀️",
+     "title": {
+      "en": "Dhuhr",
+      "ar": "الظهر"
+     },
+     "body": {
+      "en": "Dhuhr is prayed just after midday. It has 4 rak'ahs.",
+      "ar": "صلاة الظهر بعد زوال الشمس، وهي أربع ركعات."
+     }
+    },
+    {
+     "emoji": "🌤️",
+     "title": {
+      "en": "Asr",
+      "ar": "العصر"
+     },
+     "body": {
+      "en": "Asr is prayed in the afternoon. It has 4 rak'ahs.",
+      "ar": "صلاة العصر بعد الظهر، وهي أربع ركعات."
+     }
+    },
+    {
+     "emoji": "🌇",
+     "title": {
+      "en": "Maghrib",
+      "ar": "المغرب"
+     },
+     "body": {
+      "en": "Maghrib is prayed just after sunset. It has 3 rak'ahs.",
+      "ar": "صلاة المغرب بعد غروب الشمس، وهي ثلاث ركعات."
+     }
+    },
+    {
+     "emoji": "🌃",
+     "title": {
+      "en": "Isha",
+      "ar": "العشاء"
+     },
+     "body": {
+      "en": "Isha is prayed at night. It has 4 rak'ahs.",
+      "ar": "صلاة العشاء في الليل، وهي أربع ركعات."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "Which prayer is at dawn?",
+      "ar": "أي صلاة تكون عند الفجر؟"
+     },
+     "options": [
+      {
+       "en": "Fajr",
+       "ar": "الفجر"
+      },
+      {
+       "en": "Isha",
+       "ar": "العشاء"
+      },
+      {
+       "en": "Asr",
+       "ar": "العصر"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "How many rak'ahs does Maghrib have?",
+      "ar": "كم ركعة في صلاة المغرب؟"
+     },
+     "options": [
+      {
+       "en": "3",
+       "ar": "٣"
+      },
+      {
+       "en": "2",
+       "ar": "٢"
+      },
+      {
+       "en": "4",
+       "ar": "٤"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Which prayer is just after sunset?",
+      "ar": "أي صلاة تكون بعد غروب الشمس؟"
+     },
+     "options": [
+      {
+       "en": "Maghrib",
+       "ar": "المغرب"
+      },
+      {
+       "en": "Dhuhr",
+       "ar": "الظهر"
+      },
+      {
+       "en": "Fajr",
+       "ar": "الفجر"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ready_for_salah",
+   "module": "salah",
+   "emoji": "🧼",
+   "title": {
+    "en": "Getting ready for Salah",
+    "ar": "الاستعداد للصلاة"
+   },
+   "pages": [
+    {
+     "emoji": "💧",
+     "title": {
+      "en": "Make wudu",
+      "ar": "توضأ"
+     },
+     "body": {
+      "en": "Make sure you have wudu.",
+      "ar": "تأكد أنك على وضوء."
+     }
+    },
+    {
+     "emoji": "👕",
+     "title": {
+      "en": "Clean clothes and place",
+      "ar": "ثياب ومكان طاهر"
+     },
+     "body": {
+      "en": "Wear clean clothes that cover you properly, and pray in a clean place, like on a prayer mat.",
+      "ar": "البس ثيابًا طاهرة ساترة، وصلِّ في مكان طاهر مثل سجادة الصلاة."
+     }
+    },
+    {
+     "emoji": "🧭",
+     "title": {
+      "en": "Face the Qiblah",
+      "ar": "استقبل القبلة"
+     },
+     "body": {
+      "en": "Face the direction of the Kaaba in Makkah. This is called the Qiblah.",
+      "ar": "اتجه نحو الكعبة في مكة، وهذا الاتجاه اسمه القبلة."
+     }
+    },
+    {
+     "emoji": "💭",
+     "title": {
+      "en": "Intention",
+      "ar": "النية"
+     },
+     "body": {
+      "en": "Know in your heart which prayer you are going to pray.",
+      "ar": "اعرف في قلبك أي صلاة ستصلي."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "Which way do we face when we pray?",
+      "ar": "إلى أين نتجه في الصلاة؟"
+     },
+     "options": [
+      {
+       "en": "The Qiblah",
+       "ar": "القبلة"
+      },
+      {
+       "en": "The window",
+       "ar": "النافذة"
+      },
+      {
+       "en": "The TV",
+       "ar": "التلفاز"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What do we do before Salah to be clean?",
+      "ar": "ماذا نفعل قبل الصلاة لنكون طاهرين؟"
+     },
+     "options": [
+      {
+       "en": "Wudu",
+       "ar": "الوضوء"
+      },
+      {
+       "en": "Eat",
+       "ar": "نأكل"
+      },
+      {
+       "en": "Sleep",
+       "ar": "ننام"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "The Qiblah is the direction of…",
+      "ar": "القبلة هي اتجاه…"
+     },
+     "options": [
+      {
+       "en": "The Kaaba",
+       "ar": "الكعبة"
+      },
+      {
+       "en": "The sun",
+       "ar": "الشمس"
+      },
+      {
+       "en": "Our school",
+       "ar": "مدرستنا"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "how_to_pray",
+   "module": "salah",
+   "emoji": "🕌",
+   "steps": true,
+   "title": {
+    "en": "How to pray, step by step",
+    "ar": "كيف أصلي؟ خطوة بخطوة"
+   },
+   "pages": [
+    {
+     "emoji": "🙌",
+     "title": {
+      "en": "Takbir",
+      "ar": "تكبيرة الإحرام"
+     },
+     "body": {
+      "en": "Stand facing the Qiblah, raise your hands and say Allahu Akbar (Allah is the Greatest).",
+      "ar": "قف مستقبلًا القبلة، وارفع يديك وقل: الله أكبر."
+     },
+     "quote": {
+      "hisn": [
+       95,
+       0
+      ],
+      "ar": "اللَّهُ أَكْبَرُ",
+      "en": "Allah is the greatest"
+     }
+    },
+    {
+     "emoji": "📖",
+     "title": {
+      "en": "Standing and reciting",
+      "ar": "القيام والقراءة"
+     },
+     "body": {
+      "en": "Recite Surah Al-Fatihah, then another short surah you know.",
+      "ar": "اقرأ سورة الفاتحة، ثم سورة قصيرة تحفظها."
+     }
+    },
+    {
+     "emoji": "🙇",
+     "title": {
+      "en": "Ruku (bowing)",
+      "ar": "الركوع"
+     },
+     "body": {
+      "en": "Say Allahu Akbar and bow with your hands on your knees and your back straight. Say:",
+      "ar": "قل: الله أكبر، واركع واضعًا يديك على ركبتيك وظهرك مستوٍ، وقل:"
+     },
+     "quote": {
+      "hisn": [
+       17,
+       0
+      ],
+      "ar": "سُبْحانَ رَبِّيَ الْعَظِيمِ",
+      "en": "How perfect my Lord is, The Supreme."
+     }
+    },
+    {
+     "emoji": "🧍",
+     "title": {
+      "en": "Standing up again",
+      "ar": "الرفع من الركوع"
+     },
+     "body": {
+      "en": "Rise up and say:",
+      "ar": "ارفع من الركوع وقل:"
+     },
+     "quote": {
+      "hisn": [
+       18,
+       0
+      ],
+      "ar": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+      "en": "May Allah answer he who praises Him."
+     }
+    },
+    {
+     "emoji": "🛐",
+     "title": {
+      "en": "Sujood (prostration)",
+      "ar": "السجود"
+     },
+     "body": {
+      "en": "Say Allahu Akbar and put your forehead, nose, hands, knees and toes on the ground. Say:",
+      "ar": "قل: الله أكبر، واسجد على جبهتك وأنفك وكفيك وركبتيك وأطراف قدميك، وقل:"
+     },
+     "quote": {
+      "hisn": [
+       19,
+       0
+      ],
+      "ar": "سُبْحَانَ رَبِّيَ الأَعْلَى",
+      "en": "How perfect my Lord is, The Most High."
+     }
+    },
+    {
+     "emoji": "🧘",
+     "title": {
+      "en": "Sitting between the two sujoods",
+      "ar": "الجلوس بين السجدتين"
+     },
+     "body": {
+      "en": "Sit up and say:",
+      "ar": "اجلس وقل:"
+     },
+     "quote": {
+      "hisn": [
+       20,
+       0
+      ],
+      "ar": "رَبِّ اغْفِرْ لِي",
+      "en": "My Lord forgive me"
+     }
+    },
+    {
+     "emoji": "🛐",
+     "title": {
+      "en": "Second sujood",
+      "ar": "السجدة الثانية"
+     },
+     "body": {
+      "en": "Go down for a second sujood, just like the first. That is one rak'ah!",
+      "ar": "اسجد سجدة ثانية مثل الأولى، وبهذا تكتمل ركعة!"
+     }
+    },
+    {
+     "emoji": "☝️",
+     "title": {
+      "en": "Tashahhud",
+      "ar": "التشهد"
+     },
+     "body": {
+      "en": "After every two rak'ahs, and at the end, sit and recite the Tashahhud. Your teacher will help you learn it.",
+      "ar": "بعد كل ركعتين وفي آخر الصلاة اجلس واقرأ التشهد، وسيساعدك معلمك على حفظه."
+     }
+    },
+    {
+     "emoji": "👋",
+     "title": {
+      "en": "Taslim",
+      "ar": "التسليم"
+     },
+     "body": {
+      "en": "To finish, turn your head to the right and then to the left, saying As-salamu alaykum wa rahmatullah each time.",
+      "ar": "لتختم الصلاة التفت إلى اليمين ثم إلى اليسار وقل في كل مرة: السلام عليكم ورحمة الله."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "How do we start the prayer?",
+      "ar": "بماذا نبدأ الصلاة؟"
+     },
+     "options": [
+      {
+       "en": "Saying Allahu Akbar",
+       "ar": "بقول: الله أكبر"
+      },
+      {
+       "en": "Saying hello",
+       "ar": "بقول: مرحبًا"
+      },
+      {
+       "en": "Sitting down",
+       "ar": "بالجلوس"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Which surah do we recite in every rak'ah?",
+      "ar": "أي سورة نقرأ في كل ركعة؟"
+     },
+     "options": [
+      {
+       "en": "Al-Fatihah",
+       "ar": "الفاتحة"
+      },
+      {
+       "en": "An-Nas",
+       "ar": "الناس"
+      },
+      {
+       "en": "Al-Kawthar",
+       "ar": "الكوثر"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What is bowing called?",
+      "ar": "ماذا يسمى الانحناء في الصلاة؟"
+     },
+     "options": [
+      {
+       "en": "Ruku",
+       "ar": "الركوع"
+      },
+      {
+       "en": "Sujood",
+       "ar": "السجود"
+      },
+      {
+       "en": "Taslim",
+       "ar": "التسليم"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ramadan",
+   "module": "ramadan",
+   "emoji": "🌙",
+   "title": {
+    "en": "The month of Ramadan",
+    "ar": "شهر رمضان"
+   },
+   "pages": [
+    {
+     "emoji": "🌙",
+     "title": {
+      "en": "A special month",
+      "ar": "شهر مميز"
+     },
+     "body": {
+      "en": "Ramadan is the ninth month of the Islamic calendar. The Quran was first sent down in Ramadan.",
+      "ar": "رمضان هو الشهر التاسع في التقويم الهجري، وفيه بدأ نزول القرآن الكريم."
+     },
+     "quote": {
+      "quran": "2:185",
+      "words": [
+       0,
+       8
+      ],
+      "en": "The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people"
+     }
+    },
+    {
+     "emoji": "🍽️",
+     "title": {
+      "en": "Fasting",
+      "ar": "الصيام"
+     },
+     "body": {
+      "en": "Grown-up Muslims do not eat or drink from dawn until sunset. Children can practise little by little.",
+      "ar": "لا يأكل المسلمون الكبار ولا يشربون من الفجر حتى غروب الشمس، والأطفال يتدربون شيئًا فشيئًا."
+     },
+     "quote": {
+      "quran": "2:183"
+     }
+    },
+    {
+     "emoji": "🥣",
+     "title": {
+      "en": "Suhoor and iftar",
+      "ar": "السحور والإفطار"
+     },
+     "body": {
+      "en": "Suhoor is the meal before dawn. Iftar is the meal at sunset, often started with dates and water.",
+      "ar": "السحور وجبة قبل الفجر، والإفطار وجبة عند المغرب، ونبدؤه غالبًا بالتمر والماء."
+     }
+    },
+    {
+     "emoji": "💝",
+     "title": {
+      "en": "Doing extra good",
+      "ar": "نكثر من الخير"
+     },
+     "body": {
+      "en": "In Ramadan we read more Quran, pray more, share food and help people.",
+      "ar": "في رمضان نكثر من قراءة القرآن والصلاة ونشارك الطعام ونساعد الناس."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "When does a fasting person eat iftar?",
+      "ar": "متى يفطر الصائم؟"
+     },
+     "options": [
+      {
+       "en": "At sunset",
+       "ar": "عند غروب الشمس"
+      },
+      {
+       "en": "At noon",
+       "ar": "عند الظهر"
+      },
+      {
+       "en": "At breakfast",
+       "ar": "وقت الضحى"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What is the meal before dawn called?",
+      "ar": "ما اسم الوجبة قبل الفجر؟"
+     },
+     "options": [
+      {
+       "en": "Suhoor",
+       "ar": "السحور"
+      },
+      {
+       "en": "Iftar",
+       "ar": "الإفطار"
+      },
+      {
+       "en": "Lunch",
+       "ar": "الغداء"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Which book was first sent down in Ramadan?",
+      "ar": "أي كتاب بدأ نزوله في رمضان؟"
+     },
+     "options": [
+      {
+       "en": "The Quran",
+       "ar": "القرآن الكريم"
+      },
+      {
+       "en": "A storybook",
+       "ar": "كتاب قصص"
+      },
+      {
+       "en": "A dictionary",
+       "ar": "قاموس"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "laylat_al_qadr",
+   "module": "ramadan",
+   "emoji": "✨",
+   "title": {
+    "en": "Laylat al-Qadr",
+    "ar": "ليلة القدر"
+   },
+   "pages": [
+    {
+     "emoji": "✨",
+     "title": {
+      "en": "The Night of Decree",
+      "ar": "ليلة القدر"
+     },
+     "body": {
+      "en": "Laylat al-Qadr is one very blessed night in the last ten nights of Ramadan.",
+      "ar": "ليلة القدر ليلة مباركة في العشر الأواخر من رمضان."
+     },
+     "quote": {
+      "quran": "97:3"
+     }
+    },
+    {
+     "emoji": "🤲",
+     "title": {
+      "en": "What we do",
+      "ar": "ماذا نفعل؟"
+     },
+     "body": {
+      "en": "We pray, read Quran, make dua and ask Allah to forgive us.",
+      "ar": "نصلي ونقرأ القرآن وندعو الله ونطلب منه المغفرة."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "Laylat al-Qadr is better than…",
+      "ar": "ليلة القدر خير من…"
+     },
+     "options": [
+      {
+       "en": "A thousand months",
+       "ar": "ألف شهر"
+      },
+      {
+       "en": "One week",
+       "ar": "أسبوع"
+      },
+      {
+       "en": "Ten days",
+       "ar": "عشرة أيام"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "When is Laylat al-Qadr?",
+      "ar": "متى تكون ليلة القدر؟"
+     },
+     "options": [
+      {
+       "en": "In the last ten nights of Ramadan",
+       "ar": "في العشر الأواخر من رمضان"
+      },
+      {
+       "en": "On Eid day",
+       "ar": "يوم العيد"
+      },
+      {
+       "en": "In summer",
+       "ar": "في الصيف"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What do we do on that night?",
+      "ar": "ماذا نفعل في تلك الليلة؟"
+     },
+     "options": [
+      {
+       "en": "Pray and make dua",
+       "ar": "نصلي وندعو"
+      },
+      {
+       "en": "Watch TV all night",
+       "ar": "نشاهد التلفاز طوال الليل"
+      },
+      {
+       "en": "Nothing special",
+       "ar": "لا شيء"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "two_eids",
+   "module": "ramadan",
+   "emoji": "🎉",
+   "title": {
+    "en": "The two Eids",
+    "ar": "العيدان"
+   },
+   "pages": [
+    {
+     "emoji": "🎉",
+     "title": {
+      "en": "Eid al-Fitr",
+      "ar": "عيد الفطر"
+     },
+     "body": {
+      "en": "Eid al-Fitr is the day after Ramadan ends. We thank Allah for helping us fast.",
+      "ar": "عيد الفطر يأتي بعد انتهاء رمضان، نشكر الله فيه على أن أعاننا على الصيام."
+     }
+    },
+    {
+     "emoji": "🐑",
+     "title": {
+      "en": "Eid al-Adha",
+      "ar": "عيد الأضحى"
+     },
+     "body": {
+      "en": "Eid al-Adha comes during the days of Hajj. Many families share meat with relatives and people in need.",
+      "ar": "عيد الأضحى يأتي في أيام الحج، وتتقاسم كثير من الأسر لحم الأضحية مع الأقارب والمحتاجين."
+     }
+    },
+    {
+     "emoji": "🕌",
+     "title": {
+      "en": "The Eid prayer",
+      "ar": "صلاة العيد"
+     },
+     "body": {
+      "en": "On Eid morning, Muslims go to the Eid prayer together.",
+      "ar": "في صباح العيد يذهب المسلمون معًا إلى صلاة العيد."
+     }
+    },
+    {
+     "emoji": "🎁",
+     "title": {
+      "en": "Sharing happiness",
+      "ar": "نشارك الفرح"
+     },
+     "body": {
+      "en": "We wear nice clothes, visit family, give gifts and say Eid Mubarak.",
+      "ar": "نلبس ثيابًا جميلة ونزور الأقارب ونتبادل الهدايا ونقول: عيد مبارك."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "Which Eid comes right after Ramadan?",
+      "ar": "أي عيد يأتي بعد رمضان؟"
+     },
+     "options": [
+      {
+       "en": "Eid al-Fitr",
+       "ar": "عيد الفطر"
+      },
+      {
+       "en": "Eid al-Adha",
+       "ar": "عيد الأضحى"
+      },
+      {
+       "en": "Neither",
+       "ar": "لا هذا ولا ذاك"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "How many Eids do Muslims celebrate each year?",
+      "ar": "كم عيدًا يحتفل به المسلمون كل عام؟"
+     },
+     "options": [
+      {
+       "en": "2",
+       "ar": "٢"
+      },
+      {
+       "en": "1",
+       "ar": "١"
+      },
+      {
+       "en": "5",
+       "ar": "٥"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What do we say on Eid?",
+      "ar": "ماذا نقول في العيد؟"
+     },
+     "options": [
+      {
+       "en": "Eid Mubarak",
+       "ar": "عيد مبارك"
+      },
+      {
+       "en": "Good night",
+       "ar": "تصبح على خير"
+      },
+      {
+       "en": "Happy birthday",
+       "ar": "عيد ميلاد سعيد"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "salam",
+   "module": "manners",
+   "emoji": "👋",
+   "title": {
+    "en": "Greeting with salam",
+    "ar": "إلقاء السلام"
+   },
+   "pages": [
+    {
+     "emoji": "👋",
+     "title": {
+      "en": "Say salam",
+      "ar": "ألقِ السلام"
+     },
+     "body": {
+      "en": "When we meet someone we say As-salamu alaykum: peace be upon you.",
+      "ar": "عندما نلقى أحدًا نقول: السلام عليكم."
+     }
+    },
+    {
+     "emoji": "😊",
+     "title": {
+      "en": "Reply even better",
+      "ar": "رُدّ بأحسن منها"
+     },
+     "body": {
+      "en": "When someone greets us, we answer: Wa alaykum as-salam, or with an even better greeting.",
+      "ar": "إذا سلّم علينا أحد نرد: وعليكم السلام، أو بتحية أحسن منها."
+     },
+     "quote": {
+      "quran": "4:86"
+     }
+    },
+    {
+     "emoji": "🏠",
+     "title": {
+      "en": "At home too",
+      "ar": "وفي البيت أيضًا"
+     },
+     "body": {
+      "en": "Say salam when you come home to your family.",
+      "ar": "سلِّم على أهلك عندما تدخل البيت."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "What does As-salamu alaykum mean?",
+      "ar": "ما معنى السلام عليكم؟"
+     },
+     "options": [
+      {
+       "en": "Peace be upon you",
+       "ar": "الأمان والسلام لكم"
+      },
+      {
+       "en": "Goodbye",
+       "ar": "وداعًا"
+      },
+      {
+       "en": "Hurry up",
+       "ar": "أسرع"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "How do we reply to salam?",
+      "ar": "كيف نرد السلام؟"
+     },
+     "options": [
+      {
+       "en": "Wa alaykum as-salam",
+       "ar": "وعليكم السلام"
+      },
+      {
+       "en": "We stay quiet",
+       "ar": "نسكت"
+      },
+      {
+       "en": "We walk away",
+       "ar": "نمشي بعيدًا"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Should we say salam when we come home?",
+      "ar": "هل نسلّم عندما ندخل البيت؟"
+     },
+     "options": [
+      {
+       "en": "Yes",
+       "ar": "نعم"
+      },
+      {
+       "en": "No",
+       "ar": "لا"
+      },
+      {
+       "en": "Only on Fridays",
+       "ar": "يوم الجمعة فقط"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "parents",
+   "module": "manners",
+   "emoji": "👨‍👩‍👧",
+   "title": {
+    "en": "Being kind to parents",
+    "ar": "بر الوالدين"
+   },
+   "pages": [
+    {
+     "emoji": "💗",
+     "title": {
+      "en": "Allah tells us",
+      "ar": "أمرنا الله"
+     },
+     "body": {
+      "en": "Allah tells us to be very good to our parents.",
+      "ar": "أمرنا الله بالإحسان إلى الوالدين."
+     },
+     "quote": {
+      "quran": "17:23",
+      "words": [
+       6,
+       8
+      ],
+      "en": "and to parents, good treatment"
+     }
+    },
+    {
+     "emoji": "🗣️",
+     "title": {
+      "en": "Gentle words",
+      "ar": "كلام لطيف"
+     },
+     "body": {
+      "en": "Speak kindly to your parents, listen to them and never shout at them.",
+      "ar": "كلِّم والديك بلطف، واسمع كلامهما، ولا ترفع صوتك عليهما."
+     }
+    },
+    {
+     "emoji": "🧹",
+     "title": {
+      "en": "Helping at home",
+      "ar": "المساعدة في البيت"
+     },
+     "body": {
+      "en": "Help your parents: tidy your toys, set the table, and say thank you.",
+      "ar": "ساعد والديك: رتّب ألعابك، وجهّز المائدة، وقل: شكرًا."
+     }
+    },
+    {
+     "emoji": "🤲",
+     "title": {
+      "en": "Make dua for them",
+      "ar": "ادعُ لهما"
+     },
+     "body": {
+      "en": "Make dua for your parents. You can learn a dua for them in Daily Duas.",
+      "ar": "ادعُ لوالديك، وتجد دعاءً لهما في الأدعية اليومية."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "How should we speak to our parents?",
+      "ar": "كيف نكلم والدينا؟"
+     },
+     "options": [
+      {
+       "en": "Kindly",
+       "ar": "بلطف"
+      },
+      {
+       "en": "Rudely",
+       "ar": "بقسوة"
+      },
+      {
+       "en": "By shouting",
+       "ar": "بالصراخ"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Who tells us to be good to our parents?",
+      "ar": "من أمرنا بالإحسان إلى الوالدين؟"
+     },
+     "options": [
+      {
+       "en": "Allah",
+       "ar": "الله"
+      },
+      {
+       "en": "Nobody",
+       "ar": "لا أحد"
+      },
+      {
+       "en": "A cartoon",
+       "ar": "رسوم متحركة"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Which is a way to help at home?",
+      "ar": "أي هذه مساعدة في البيت؟"
+     },
+     "options": [
+      {
+       "en": "Tidying my toys",
+       "ar": "ترتيب ألعابي"
+      },
+      {
+       "en": "Making a mess",
+       "ar": "نشر الفوضى"
+      },
+      {
+       "en": "Hiding the keys",
+       "ar": "إخفاء المفاتيح"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "good_character",
+   "module": "manners",
+   "emoji": "🌻",
+   "title": {
+    "en": "Honesty and kindness",
+    "ar": "الصدق واللطف"
+   },
+   "pages": [
+    {
+     "emoji": "✅",
+     "title": {
+      "en": "Tell the truth",
+      "ar": "قل الصدق"
+     },
+     "body": {
+      "en": "A Muslim tells the truth, even when it is hard.",
+      "ar": "المسلم يقول الصدق حتى لو كان صعبًا."
+     }
+    },
+    {
+     "emoji": "😊",
+     "title": {
+      "en": "Smile",
+      "ar": "ابتسم"
+     },
+     "body": {
+      "en": "Smiling at others is a kind act.",
+      "ar": "الابتسامة في وجه الناس عمل لطيف."
+     }
+    },
+    {
+     "emoji": "🤝",
+     "title": {
+      "en": "Share and help",
+      "ar": "شارك وساعد"
+     },
+     "body": {
+      "en": "Share your things, help your friends and be gentle with animals.",
+      "ar": "شارك أشياءك، وساعد أصدقاءك، وكن رحيمًا بالحيوانات."
+     }
+    },
+    {
+     "emoji": "🙅",
+     "title": {
+      "en": "Don't show off",
+      "ar": "لا تتكبر"
+     },
+     "body": {
+      "en": "We are humble and never look down on anyone.",
+      "ar": "نكون متواضعين ولا نحتقر أحدًا."
+     },
+     "quote": {
+      "quran": "31:18"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "What does a Muslim always tell?",
+      "ar": "ماذا يقول المسلم دائمًا؟"
+     },
+     "options": [
+      {
+       "en": "The truth",
+       "ar": "الصدق"
+      },
+      {
+       "en": "Lies",
+       "ar": "الكذب"
+      },
+      {
+       "en": "Secrets",
+       "ar": "الأسرار"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Is smiling at others a kind act?",
+      "ar": "هل الابتسامة في وجه الناس عمل لطيف؟"
+     },
+     "options": [
+      {
+       "en": "Yes",
+       "ar": "نعم"
+      },
+      {
+       "en": "No",
+       "ar": "لا"
+      },
+      {
+       "en": "Only at home",
+       "ar": "في البيت فقط"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "How should we treat animals?",
+      "ar": "كيف نعامل الحيوانات؟"
+     },
+     "options": [
+      {
+       "en": "Gently",
+       "ar": "برحمة"
+      },
+      {
+       "en": "Roughly",
+       "ar": "بقسوة"
+      },
+      {
+       "en": "We tease them",
+       "ar": "نؤذيها"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "eating_manners",
+   "module": "manners",
+   "emoji": "🍽️",
+   "title": {
+    "en": "Manners when eating",
+    "ar": "آداب الطعام"
+   },
+   "pages": [
+    {
+     "emoji": "🤲",
+     "title": {
+      "en": "Start with Bismillah",
+      "ar": "ابدأ بالتسمية"
+     },
+     "body": {
+      "en": "Say Bismillah before you eat.",
+      "ar": "قل: بسم الله قبل أن تأكل."
+     }
+    },
+    {
+     "emoji": "✋",
+     "title": {
+      "en": "Use your right hand",
+      "ar": "كُل بيمينك"
+     },
+     "body": {
+      "en": "Eat and drink with your right hand.",
+      "ar": "كُل واشرب بيدك اليمنى."
+     }
+    },
+    {
+     "emoji": "🍽️",
+     "title": {
+      "en": "Eat what is near you",
+      "ar": "كُل مما يليك"
+     },
+     "body": {
+      "en": "Take food from the side of the plate that is in front of you.",
+      "ar": "خُذ الطعام من الجهة التي أمامك."
+     }
+    },
+    {
+     "emoji": "🚯",
+     "title": {
+      "en": "Don't waste food",
+      "ar": "لا تُسرف"
+     },
+     "body": {
+      "en": "Take only what you can finish, and don't waste food.",
+      "ar": "خُذ ما تستطيع أن تأكله، ولا تُضيّع الطعام."
+     }
+    },
+    {
+     "emoji": "😋",
+     "title": {
+      "en": "End with Alhamdulillah",
+      "ar": "اختم بالحمد"
+     },
+     "body": {
+      "en": "Thank Allah when you finish. The dua after eating is in Daily Duas.",
+      "ar": "احمد الله عندما تنتهي، وتجد دعاء ما بعد الطعام في الأدعية اليومية."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "What do we say before eating?",
+      "ar": "ماذا نقول قبل الأكل؟"
+     },
+     "options": [
+      {
+       "en": "Bismillah",
+       "ar": "بسم الله"
+      },
+      {
+       "en": "Goodbye",
+       "ar": "مع السلامة"
+      },
+      {
+       "en": "Nothing",
+       "ar": "لا شيء"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Which hand do we eat with?",
+      "ar": "بأي يد نأكل؟"
+     },
+     "options": [
+      {
+       "en": "The right hand",
+       "ar": "اليد اليمنى"
+      },
+      {
+       "en": "The left hand",
+       "ar": "اليد اليسرى"
+      },
+      {
+       "en": "Our feet",
+       "ar": "بأقدامنا"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Is it good to waste food?",
+      "ar": "هل يجوز أن نضيّع الطعام؟"
+     },
+     "options": [
+      {
+       "en": "No",
+       "ar": "لا"
+      },
+      {
+       "en": "Yes",
+       "ar": "نعم"
+      },
+      {
+       "en": "Only vegetables",
+       "ar": "الخضار فقط"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "story_honest_amina",
+   "module": "stories",
+   "emoji": "🪙",
+   "fiction": true,
+   "title": {
+    "en": "Amina and the lost coin",
+    "ar": "أمينة والقطعة النقدية الضائعة"
+   },
+   "pages": [
+    {
+     "emoji": "🏪",
+     "title": {
+      "en": "At the shop",
+      "ar": "في الدكان"
+     },
+     "body": {
+      "en": "Amina went to the shop with her father to buy bread.",
+      "ar": "ذهبت أمينة مع أبيها إلى الدكان لتشتري الخبز."
+     }
+    },
+    {
+     "emoji": "🪙",
+     "title": {
+      "en": "Something shiny",
+      "ar": "شيء لامع"
+     },
+     "body": {
+      "en": "On the floor she saw a shiny coin. Nobody was looking.",
+      "ar": "رأت على الأرض قطعة نقدية لامعة، ولم يكن أحد ينظر."
+     }
+    },
+    {
+     "emoji": "🤔",
+     "title": {
+      "en": "What should I do?",
+      "ar": "ماذا أفعل؟"
+     },
+     "body": {
+      "en": "Amina thought: \"This is not mine. Allah sees everything.\"",
+      "ar": "فكّرت أمينة: «هذه ليست لي، والله يرى كل شيء.»"
+     }
+    },
+    {
+     "emoji": "🤝",
+     "title": {
+      "en": "Giving it back",
+      "ar": "إرجاع الأمانة"
+     },
+     "body": {
+      "en": "She gave the coin to the shopkeeper. \"Someone lost this,\" she said.",
+      "ar": "أعطت القطعة لصاحب الدكان وقالت: «أحدهم أضاع هذه.»"
+     }
+    },
+    {
+     "emoji": "😊",
+     "title": {
+      "en": "A happy heart",
+      "ar": "قلب سعيد"
+     },
+     "body": {
+      "en": "An old man came back looking for his coin. He smiled and said, \"Jazakallahu khayra!\" Amina felt happy inside.",
+      "ar": "عاد رجل كبير يبحث عن قطعته، فابتسم وقال: «جزاك الله خيرًا!» وشعرت أمينة بالسعادة في قلبها."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "What did Amina find?",
+      "ar": "ماذا وجدت أمينة؟"
+     },
+     "options": [
+      {
+       "en": "A coin",
+       "ar": "قطعة نقدية"
+      },
+      {
+       "en": "A toy",
+       "ar": "لعبة"
+      },
+      {
+       "en": "A cat",
+       "ar": "قطة"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What did Amina do with it?",
+      "ar": "ماذا فعلت بها أمينة؟"
+     },
+     "options": [
+      {
+       "en": "She gave it back",
+       "ar": "أرجعتها"
+      },
+      {
+       "en": "She kept it",
+       "ar": "احتفظت بها"
+      },
+      {
+       "en": "She threw it away",
+       "ar": "رمتها"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What does this story teach us?",
+      "ar": "ماذا نتعلم من القصة؟"
+     },
+     "options": [
+      {
+       "en": "To be honest",
+       "ar": "أن نكون أمناء"
+      },
+      {
+       "en": "To run fast",
+       "ar": "أن نركض بسرعة"
+      },
+      {
+       "en": "To shout",
+       "ar": "أن نصرخ"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "story_yusuf_shares",
+   "module": "stories",
+   "emoji": "🍎",
+   "fiction": true,
+   "title": {
+    "en": "Yusuf shares his lunch",
+    "ar": "يوسف يشارك طعامه"
+   },
+   "pages": [
+    {
+     "emoji": "🎒",
+     "title": {
+      "en": "Lunch time",
+      "ar": "وقت الغداء"
+     },
+     "body": {
+      "en": "At school, Yusuf opened his lunch box. Inside were two apples and a sandwich.",
+      "ar": "في المدرسة فتح يوسف علبة طعامه، فوجد تفاحتين وشطيرة."
+     }
+    },
+    {
+     "emoji": "😟",
+     "title": {
+      "en": "A sad friend",
+      "ar": "صديق حزين"
+     },
+     "body": {
+      "en": "His new friend Zaid had forgotten his lunch at home. His tummy was rumbling.",
+      "ar": "كان صديقه الجديد زيد قد نسي طعامه في البيت، وكانت بطنه تقرقر."
+     }
+    },
+    {
+     "emoji": "🍎",
+     "title": {
+      "en": "Sharing",
+      "ar": "المشاركة"
+     },
+     "body": {
+      "en": "Yusuf said \"Bismillah\" and gave Zaid one apple and half of his sandwich.",
+      "ar": "قال يوسف: «بسم الله» وأعطى زيدًا تفاحة ونصف الشطيرة."
+     }
+    },
+    {
+     "emoji": "😊",
+     "title": {
+      "en": "Friends",
+      "ar": "أصدقاء"
+     },
+     "body": {
+      "en": "They ate together and laughed. Sharing made the food taste even better!",
+      "ar": "أكلا معًا وضحكا، وكأن المشاركة جعلت الطعام ألذّ!"
+     }
+    },
+    {
+     "emoji": "🤲",
+     "title": {
+      "en": "Alhamdulillah",
+      "ar": "الحمد لله"
+     },
+     "body": {
+      "en": "After eating, both boys said \"Alhamdulillah\" and thanked Allah.",
+      "ar": "بعد الأكل قال الصديقان: «الحمد لله» وشكرا الله."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "Who forgot his lunch?",
+      "ar": "من نسي طعامه؟"
+     },
+     "options": [
+      {
+       "en": "Zaid",
+       "ar": "زيد"
+      },
+      {
+       "en": "Yusuf",
+       "ar": "يوسف"
+      },
+      {
+       "en": "The teacher",
+       "ar": "المعلم"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What did Yusuf do?",
+      "ar": "ماذا فعل يوسف؟"
+     },
+     "options": [
+      {
+       "en": "He shared his food",
+       "ar": "شارك طعامه"
+      },
+      {
+       "en": "He ate it all alone",
+       "ar": "أكله وحده"
+      },
+      {
+       "en": "He hid it",
+       "ar": "خبّأه"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What did they say after eating?",
+      "ar": "ماذا قالا بعد الأكل؟"
+     },
+     "options": [
+      {
+       "en": "Alhamdulillah",
+       "ar": "الحمد لله"
+      },
+      {
+       "en": "Goodbye",
+       "ar": "مع السلامة"
+      },
+      {
+       "en": "Nothing",
+       "ar": "لا شيء"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "story_noor_kitten",
+   "module": "stories",
+   "emoji": "🐱",
+   "fiction": true,
+   "title": {
+    "en": "Maryam and the thirsty kitten",
+    "ar": "مريم والقطة العطشى"
+   },
+   "pages": [
+    {
+     "emoji": "☀️",
+     "title": {
+      "en": "A hot day",
+      "ar": "يوم حار"
+     },
+     "body": {
+      "en": "It was a very hot day. Maryam was playing in the garden.",
+      "ar": "كان يومًا حارًا جدًا، وكانت مريم تلعب في الحديقة."
+     }
+    },
+    {
+     "emoji": "🐱",
+     "title": {
+      "en": "A little kitten",
+      "ar": "قطة صغيرة"
+     },
+     "body": {
+      "en": "Under a tree she saw a small kitten. It looked tired and thirsty.",
+      "ar": "رأت تحت شجرة قطة صغيرة تبدو متعبة وعطشى."
+     }
+    },
+    {
+     "emoji": "🥣",
+     "title": {
+      "en": "Water to drink",
+      "ar": "ماء للشرب"
+     },
+     "body": {
+      "en": "Maryam brought a bowl of water and put it gently near the kitten.",
+      "ar": "أحضرت مريم وعاءً من الماء ووضعته بلطف قرب القطة."
+     }
+    },
+    {
+     "emoji": "😺",
+     "title": {
+      "en": "Feeling better",
+      "ar": "تحسّنت القطة"
+     },
+     "body": {
+      "en": "The kitten drank and drank, then purred happily.",
+      "ar": "شربت القطة كثيرًا ثم أخذت تخرخر بسعادة."
+     }
+    },
+    {
+     "emoji": "💗",
+     "title": {
+      "en": "Kind to animals",
+      "ar": "الرحمة بالحيوان"
+     },
+     "body": {
+      "en": "Maryam's mother said, \"Allah loves it when we are kind to His creatures.\"",
+      "ar": "قالت أم مريم: «الله يحب أن نرحم مخلوقاته.»"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "What did the kitten need?",
+      "ar": "ماذا كانت القطة تحتاج؟"
+     },
+     "options": [
+      {
+       "en": "Water",
+       "ar": "الماء"
+      },
+      {
+       "en": "A ball",
+       "ar": "كرة"
+      },
+      {
+       "en": "A hat",
+       "ar": "قبعة"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "How did Maryam treat the kitten?",
+      "ar": "كيف عاملت مريم القطة؟"
+     },
+     "options": [
+      {
+       "en": "Kindly",
+       "ar": "برحمة"
+      },
+      {
+       "en": "Roughly",
+       "ar": "بقسوة"
+      },
+      {
+       "en": "She ignored it",
+       "ar": "تجاهلتها"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "story_zaid_sorry",
+   "module": "stories",
+   "emoji": "🧱",
+   "fiction": true,
+   "title": {
+    "en": "Zaid says sorry",
+    "ar": "زيد يعتذر"
+   },
+   "pages": [
+    {
+     "emoji": "🧱",
+     "title": {
+      "en": "The tall tower",
+      "ar": "البرج العالي"
+     },
+     "body": {
+      "en": "Zaid's little sister Huda built a tall tower of blocks.",
+      "ar": "بنت هدى أخت زيد الصغيرة برجًا عاليًا من المكعبات."
+     }
+    },
+    {
+     "emoji": "💥",
+     "title": {
+      "en": "Crash!",
+      "ar": "تحطّم!"
+     },
+     "body": {
+      "en": "Zaid ran past too fast and the tower fell down. Huda started to cry.",
+      "ar": "مرّ زيد مسرعًا فسقط البرج، وبدأت هدى تبكي."
+     }
+    },
+    {
+     "emoji": "😠",
+     "title": {
+      "en": "Feeling cross",
+      "ar": "شعور بالضيق"
+     },
+     "body": {
+      "en": "Zaid felt cross and wanted to say \"It's not my fault!\" Instead he said \"A'udhu billah\" and took a deep breath.",
+      "ar": "شعر زيد بالضيق وأراد أن يقول: «ليس ذنبي!» لكنه قال: «أعوذ بالله» وتنفّس بعمق."
+     }
+    },
+    {
+     "emoji": "🙏",
+     "title": {
+      "en": "I'm sorry",
+      "ar": "أنا آسف"
+     },
+     "body": {
+      "en": "Zaid said, \"I'm sorry, Huda. Let me help you build it again.\"",
+      "ar": "قال زيد: «أنا آسف يا هدى، دعيني أساعدك في بنائه من جديد.»"
+     }
+    },
+    {
+     "emoji": "🏰",
+     "title": {
+      "en": "Even better",
+      "ar": "أجمل من قبل"
+     },
+     "body": {
+      "en": "Together they built an even taller tower. Huda gave Zaid a big smile.",
+      "ar": "بنيا معًا برجًا أعلى من قبل، وابتسمت هدى لزيد ابتسامة كبيرة."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": {
+      "en": "What happened to Huda's tower?",
+      "ar": "ماذا حدث لبرج هدى؟"
+     },
+     "options": [
+      {
+       "en": "It fell down",
+       "ar": "سقط"
+      },
+      {
+       "en": "It flew away",
+       "ar": "طار"
+      },
+      {
+       "en": "It got bigger by itself",
+       "ar": "كبر وحده"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What did Zaid say to his sister?",
+      "ar": "ماذا قال زيد لأخته؟"
+     },
+     "options": [
+      {
+       "en": "I'm sorry",
+       "ar": "أنا آسف"
+      },
+      {
+       "en": "Go away",
+       "ar": "اذهبي"
+      },
+      {
+       "en": "It's your fault",
+       "ar": "هذا ذنبك"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What can we say when we feel angry?",
+      "ar": "ماذا نقول عندما نغضب؟"
+     },
+     "options": [
+      {
+       "en": "A'udhu billah",
+       "ar": "أعوذ بالله"
+      },
+      {
+       "en": "Hooray",
+       "ar": "يا سلام"
+      },
+      {
+       "en": "Good night",
+       "ar": "تصبح على خير"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+  "@@locale": "en",
+  "appTitle": "Muslim Kids Academy",
+  "tagline": "Learn, Play & Grow with Islam",
+  "navHome": "Home",
+  "navLearn": "Learn",
+  "navPlay": "Play",
+  "navStories": "Stories",
+  "navJourney": "My Journey",
+  "onboardWelcomeTitle": "Welcome to Muslim Kids Academy",
+  "onboardWelcomeBody": "Discover the beauty of Islam through fun and interactive learning.",
+  "onboardLearnTitle": "Learn",
+  "onboardLearnBody": "Explore Quran, Arabic, duas, Salah and Islamic teachings.",
+  "onboardPlayTitle": "Play",
+  "onboardPlayBody": "Enjoy educational games, puzzles, quizzes and learning activities.",
+  "onboardGrowTitle": "Grow",
+  "onboardGrowBody": "Celebrate learning achievements and build Islamic knowledge one step at a time.",
+  "next": "Next",
+  "skip": "Skip",
+  "back": "Back",
+  "cancel": "Cancel",
+  "setupTitle": "Let's set things up",
+  "setupSubtitle": "For parents: these choices stay on this device only.",
+  "ageGroupLabel": "Age group",
+  "ageGroup46": "4–6 years",
+  "ageGroup79": "7–9 years",
+  "ageGroup1012": "10–12 years",
+  "languageLabel": "Language",
+  "languageSystem": "Device language",
+  "languageEnglish": "English",
+  "languageArabic": "العربية",
+  "nicknameLabel": "Nickname (optional)",
+  "nicknameHint": "e.g. Little Star",
+  "nicknamePrivacy": "Please use a nickname, not a full name.",
+  "avatarLabel": "Choose a friend",
+  "avatarName": "Avatar {number}",
+  "@avatarName": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "audioLabel": "Sound",
+  "narrationLabel": "Read-aloud narration",
+  "soundEffectsLabel": "Sound effects",
+  "letsBegin": "Let's begin!",
+  "greeting": "Assalamu Alaikum",
+  "greetingName": "Assalamu Alaikum, {name}!",
+  "@greetingName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mascotPrompt": "What shall we learn today?",
+  "continueLearning": "Continue learning",
+  "startLearning": "Start your first lesson",
+  "startLearningBody": "Pick a topic and begin your journey.",
+  "dailyActivity": "Today's activity",
+  "featuredStory": "Featured story",
+  "featuredStoryBody": "Beautiful illustrated stories are on their way.",
+  "yourProgress": "Your progress",
+  "starsCount": "{count, plural, =0{No stars yet} =1{1 star} other{{count} stars}}",
+  "@starsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonsCount": "{count, plural, =0{No lessons yet} =1{1 lesson done} other{{count} lessons done}}",
+  "@lessonsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exploreTitle": "Explore",
+  "catLearnIslam": "Learn Islam",
+  "catQuran": "Quran Academy",
+  "catArabic": "Arabic Alphabet",
+  "catDuas": "Daily Duas",
+  "catSalah": "Learn Salah",
+  "catWudu": "Learn Wudu",
+  "catStories": "Islamic Stories",
+  "catQuiz": "Islamic Quiz",
+  "catGames": "Educational Games",
+  "catRamadan": "Ramadan & Eid",
+  "catManners": "Good Manners",
+  "catNames": "Names of Allah",
+  "comingSoon": "Coming soon",
+  "comingSoonTitle": "This is being prepared",
+  "comingSoonBody": "We are carefully preparing and reviewing this section. It will be free for everyone, in sha Allah.",
+  "learnHubTitle": "What would you like to learn?",
+  "playHubTitle": "Let's play and learn!",
+  "storiesHubTitle": "Story library",
+  "journeyTitle": "My Journey",
+  "journeyBadges": "Badges",
+  "journeyBadgesBody": "Badges celebrate what you learn. Keep exploring!",
+  "badgeArabicExplorer": "Arabic Explorer",
+  "badgeQuranLearner": "Quran Learner",
+  "badgeDuaExplorer": "Dua Explorer",
+  "badgeStoryExplorer": "Story Explorer",
+  "badgeLittleScholar": "Little Scholar",
+  "badgeKnowledgeStar": "Knowledge Star",
+  "badgePuzzleMaster": "Puzzle Master",
+  "badgeRamadanExplorer": "Ramadan Explorer",
+  "badgeNotYet": "Not earned yet",
+  "parentsArea": "Parents Area",
+  "parentalGateTitle": "Ask a grown-up",
+  "parentalGateQuestion": "What is {a} × {b}?",
+  "@parentalGateQuestion": {
+    "placeholders": {
+      "a": {
+        "type": "int"
+      },
+      "b": {
+        "type": "int"
+      }
+    }
+  },
+  "parentalGateWrong": "Not quite. Here's a new one.",
+  "parentalGateEnter": "Enter",
+  "settingsTitle": "Settings",
+  "reducedMotionLabel": "Reduce motion",
+  "textSizeLabel": "Text size",
+  "aboutLabel": "About",
+  "aboutBody": "A free, ad-free charitable project (Sadaqah Jariyah). No accounts, no tracking. Everything stays on this device.",
+  "versionLabel": "Version {version}",
+  "@versionLabel": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteAllData": "Delete all data on this device",
+  "deleteAllDataConfirm": "This removes all profiles, progress and settings from this device. This cannot be undone.",
+  "delete": "Delete",
+  "licensesLabel": "Open-source licences and credits",
+  "arabicLettersTitle": "Arabic Alphabet",
+  "letterForms": "Letter shapes",
+  "formIsolated": "Alone",
+  "formInitial": "Beginning",
+  "formMedial": "Middle",
+  "formFinal": "End",
+  "exampleWords": "Example word",
+  "traceIt": "Trace it",
+  "quizIt": "Quiz",
+  "draftBadge": "DRAFT – not yet reviewed",
+  "traceInstruction": "Trace the letter with your finger",
+  "reset": "Start again",
+  "check": "I'm done",
+  "traceGreat": "MashaAllah! Beautiful writing!",
+  "traceTryMore": "Great effort! Try to trace the whole letter.",
+  "quizFindLetter": "Find the letter {name}",
+  "quizWhichLetter": "Which letter is this?",
+  "quizStartsWith": "Which word starts with {letter}?",
+  "quizCorrect": "MashaAllah!",
+  "quizTryAgain": "Try again!",
+  "quizDone": "Great effort!",
+  "quizScore": "{correct} of {total} right on the first try",
+  "backToLetters": "Back to letters",
+  "playAgain": "Play again",
+  "questionOf": "Question {n} of {total}",
+  "@quizFindLetter": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@quizStartsWith": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "@quizScore": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@questionOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "myFavorites": "My favourites",
+  "addFavorite": "Add to favourites",
+  "removeFavorite": "Remove from favourites",
+  "howToSay": "How to say it",
+  "meaning": "Meaning",
+  "sourceLabel": "Source",
+  "fromQuran": "Quran",
+  "repeatTimes": "Say it {count} times",
+  "@repeatTimes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceIntro": "Hide the words and say it from memory {count} times.",
+  "@practiceIntro": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learnedDua": "Well done! You learned this dua.",
+  "hideWords": "Hide words",
+  "showWords": "Show words",
+  "iSaidIt": "I said it!",
+  "fullSourceText": "Full text in the source (for parents and teachers)",
+  "versesCount": "{count, plural, =1{1 verse} other{{count} verses}}",
+  "@versesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "verseN": "Verse {count}",
+  "@verseN": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tapToReveal": "Tap to show",
+  "memorizeMode": "Memorise",
+  "memorizeHelp": "Say each verse from memory, then tap it to check.",
+  "iRecitedIt": "I can recite it!",
+  "surahLearned": "MashaAllah! You learned this surah.",
+  "quranSourceNote": "Arabic: Uthmani script (King Fahd Complex). English meaning: Saheeh International.",
+  "nameNumber": "Name {count} of 99",
+  "@nameNumber": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inTheQuran": "In the Quran",
+  "nameLearned": "You learned this name!",
+  "iLearnedIt": "I learned it!",
+  "previous": "Back",
+  "lessonN": "Lesson {count}",
+  "@lessonN": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stepN": "Step {count}",
+  "@stepN": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "startQuiz": "Quiz time!",
+  "backToLessons": "Back to lessons",
+  "newQuestions": "New questions",
+  "backToPlay": "Back to Play",
+  "gameMemory": "Letter memory",
+  "gameMemoryBody": "Find each letter and its name.",
+  "gameWuduOrder": "Wudu in order",
+  "gameSalahOrder": "Salah in order",
+  "gameOrderBody": "Tap the steps in the right order.",
+  "backToGames": "Back to games",
+  "hiddenCard": "Hidden card",
+  "turnsUsed": "You finished in {count} turns",
+  "@turnsUsed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mistakesMade": "{count, plural, =0{No mistakes!} =1{1 mistake} other{{count} mistakes}}",
+  "@mistakesMade": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stepOf": "Step {n} of {total}",
+  "@stepOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "storyFictionNote": "A made-up story to help us learn good manners."
+}

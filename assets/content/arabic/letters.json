@@ -1,0 +1,593 @@
+{
+ "_about": "Arabic alphabet lessons. Letter names/forms are standard; example words need educator review before release.",
+ "letters": [
+  {
+   "id": "alif",
+   "order": 1,
+   "letter": "ا",
+   "name_ar": "ألف",
+   "name_translit": "Alif",
+   "examples": [
+    {
+     "word": "أسد",
+     "translit": "asad",
+     "meaning_en": "lion",
+     "emoji": "🦁"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "baa",
+   "order": 2,
+   "letter": "ب",
+   "name_ar": "باء",
+   "name_translit": "Baa",
+   "examples": [
+    {
+     "word": "باب",
+     "translit": "baab",
+     "meaning_en": "door",
+     "emoji": "🚪"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "taa",
+   "order": 3,
+   "letter": "ت",
+   "name_ar": "تاء",
+   "name_translit": "Taa",
+   "examples": [
+    {
+     "word": "تفاحة",
+     "translit": "tuffaaḥa",
+     "meaning_en": "apple",
+     "emoji": "🍎"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "thaa",
+   "order": 4,
+   "letter": "ث",
+   "name_ar": "ثاء",
+   "name_translit": "Thaa",
+   "examples": [
+    {
+     "word": "ثعلب",
+     "translit": "thaʿlab",
+     "meaning_en": "fox",
+     "emoji": "🦊"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "jeem",
+   "order": 5,
+   "letter": "ج",
+   "name_ar": "جيم",
+   "name_translit": "Jeem",
+   "examples": [
+    {
+     "word": "جمل",
+     "translit": "jamal",
+     "meaning_en": "camel",
+     "emoji": "🐫"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "haa_heavy",
+   "order": 6,
+   "letter": "ح",
+   "name_ar": "حاء",
+   "name_translit": "Ḥaa",
+   "examples": [
+    {
+     "word": "حصان",
+     "translit": "ḥiṣaan",
+     "meaning_en": "horse",
+     "emoji": "🐴"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "khaa",
+   "order": 7,
+   "letter": "خ",
+   "name_ar": "خاء",
+   "name_translit": "Khaa",
+   "examples": [
+    {
+     "word": "خروف",
+     "translit": "kharoof",
+     "meaning_en": "sheep",
+     "emoji": "🐑"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "daal",
+   "order": 8,
+   "letter": "د",
+   "name_ar": "دال",
+   "name_translit": "Daal",
+   "examples": [
+    {
+     "word": "دب",
+     "translit": "dubb",
+     "meaning_en": "bear",
+     "emoji": "🐻"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "dhaal",
+   "order": 9,
+   "letter": "ذ",
+   "name_ar": "ذال",
+   "name_translit": "Dhaal",
+   "examples": [
+    {
+     "word": "ذرة",
+     "translit": "dhura",
+     "meaning_en": "corn",
+     "emoji": "🌽"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "raa",
+   "order": 10,
+   "letter": "ر",
+   "name_ar": "راء",
+   "name_translit": "Raa",
+   "examples": [
+    {
+     "word": "ريشة",
+     "translit": "reesha",
+     "meaning_en": "feather",
+     "emoji": "🪶"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "zaay",
+   "order": 11,
+   "letter": "ز",
+   "name_ar": "زاي",
+   "name_translit": "Zaay",
+   "examples": [
+    {
+     "word": "زرافة",
+     "translit": "zaraafa",
+     "meaning_en": "giraffe",
+     "emoji": "🦒"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "seen",
+   "order": 12,
+   "letter": "س",
+   "name_ar": "سين",
+   "name_translit": "Seen",
+   "examples": [
+    {
+     "word": "سمكة",
+     "translit": "samaka",
+     "meaning_en": "fish",
+     "emoji": "🐟"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "sheen",
+   "order": 13,
+   "letter": "ش",
+   "name_ar": "شين",
+   "name_translit": "Sheen",
+   "examples": [
+    {
+     "word": "شمس",
+     "translit": "shams",
+     "meaning_en": "sun",
+     "emoji": "☀️"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "saad",
+   "order": 14,
+   "letter": "ص",
+   "name_ar": "صاد",
+   "name_translit": "Ṣaad",
+   "examples": [
+    {
+     "word": "صاروخ",
+     "translit": "ṣaarookh",
+     "meaning_en": "rocket",
+     "emoji": "🚀"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "daad",
+   "order": 15,
+   "letter": "ض",
+   "name_ar": "ضاد",
+   "name_translit": "Ḍaad",
+   "examples": [
+    {
+     "word": "ضفدع",
+     "translit": "ḍifdaʿ",
+     "meaning_en": "frog",
+     "emoji": "🐸"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "taa_heavy",
+   "order": 16,
+   "letter": "ط",
+   "name_ar": "طاء",
+   "name_translit": "Ṭaa",
+   "examples": [
+    {
+     "word": "طائرة",
+     "translit": "ṭaaʾira",
+     "meaning_en": "aeroplane",
+     "emoji": "✈️"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "dhaa_heavy",
+   "order": 17,
+   "letter": "ظ",
+   "name_ar": "ظاء",
+   "name_translit": "Ẓaa",
+   "examples": [
+    {
+     "word": "ظرف",
+     "translit": "ẓarf",
+     "meaning_en": "envelope",
+     "emoji": "✉️"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "ayn",
+   "order": 18,
+   "letter": "ع",
+   "name_ar": "عين",
+   "name_translit": "ʿAyn",
+   "examples": [
+    {
+     "word": "عنب",
+     "translit": "ʿinab",
+     "meaning_en": "grapes",
+     "emoji": "🍇"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "ghayn",
+   "order": 19,
+   "letter": "غ",
+   "name_ar": "غين",
+   "name_translit": "Ghayn",
+   "examples": [
+    {
+     "word": "غيمة",
+     "translit": "ghayma",
+     "meaning_en": "cloud",
+     "emoji": "☁️"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "faa",
+   "order": 20,
+   "letter": "ف",
+   "name_ar": "فاء",
+   "name_translit": "Faa",
+   "examples": [
+    {
+     "word": "فيل",
+     "translit": "feel",
+     "meaning_en": "elephant",
+     "emoji": "🐘"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "qaaf",
+   "order": 21,
+   "letter": "ق",
+   "name_ar": "قاف",
+   "name_translit": "Qaaf",
+   "examples": [
+    {
+     "word": "قمر",
+     "translit": "qamar",
+     "meaning_en": "moon",
+     "emoji": "🌕"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "kaaf",
+   "order": 22,
+   "letter": "ك",
+   "name_ar": "كاف",
+   "name_translit": "Kaaf",
+   "examples": [
+    {
+     "word": "كتاب",
+     "translit": "kitaab",
+     "meaning_en": "book",
+     "emoji": "📖"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "laam",
+   "order": 23,
+   "letter": "ل",
+   "name_ar": "لام",
+   "name_translit": "Laam",
+   "examples": [
+    {
+     "word": "ليمون",
+     "translit": "laymoon",
+     "meaning_en": "lemon",
+     "emoji": "🍋"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "meem",
+   "order": 24,
+   "letter": "م",
+   "name_ar": "ميم",
+   "name_translit": "Meem",
+   "examples": [
+    {
+     "word": "موز",
+     "translit": "mawz",
+     "meaning_en": "banana",
+     "emoji": "🍌"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "noon",
+   "order": 25,
+   "letter": "ن",
+   "name_ar": "نون",
+   "name_translit": "Noon",
+   "examples": [
+    {
+     "word": "نحلة",
+     "translit": "naḥla",
+     "meaning_en": "bee",
+     "emoji": "🐝"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "haa",
+   "order": 26,
+   "letter": "ه",
+   "name_ar": "هاء",
+   "name_translit": "Haa",
+   "examples": [
+    {
+     "word": "هلال",
+     "translit": "hilaal",
+     "meaning_en": "crescent moon",
+     "emoji": "🌙"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "waaw",
+   "order": 27,
+   "letter": "و",
+   "name_ar": "واو",
+   "name_translit": "Waaw",
+   "examples": [
+    {
+     "word": "وردة",
+     "translit": "warda",
+     "meaning_en": "rose",
+     "emoji": "🌹"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  },
+  {
+   "id": "yaa",
+   "order": 28,
+   "letter": "ي",
+   "name_ar": "ياء",
+   "name_translit": "Yaa",
+   "examples": [
+    {
+     "word": "يد",
+     "translit": "yad",
+     "meaning_en": "hand",
+     "emoji": "✋"
+    }
+   ],
+   "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": "Example word and transliteration need educator review."
+   }
+  }
+ ]
+}

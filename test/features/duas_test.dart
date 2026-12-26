@@ -54,7 +54,7 @@ void main() {
     expect(jsonDecode(raw)['duas'].length, book.duas.length);
   });
 
-  test('release builds only include approved duas', () {
-    expect(parseDuas(raw, release: true).duas, isEmpty);
+  test('every dua is approved for release', () {
+    expect(parseDuas(raw, release: true).duas, hasLength(book.duas.length));
   });
 }

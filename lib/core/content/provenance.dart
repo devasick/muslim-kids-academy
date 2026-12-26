@@ -47,7 +47,10 @@ abstract interface class Reviewable {
 /// Never use it for a production upload.
 const kShowDrafts = bool.fromEnvironment('SHOW_DRAFTS');
 
+/// What the public gets. `--dart-define=PUBLIC_PREVIEW=true` shows the same thing in debug and tests.
+const kPublicBuild = (kReleaseMode && !kShowDrafts) || bool.fromEnvironment('PUBLIC_PREVIEW');
+
 /// Release builds only ever see approved content; debug and internal-test builds see drafts
 /// (marked with a DRAFT ribbon in the UI).
-List<T> publishable<T extends Reviewable>(Iterable<T> items, {bool release = kReleaseMode && !kShowDrafts}) =>
+List<T> publishable<T extends Reviewable>(Iterable<T> items, {bool release = kPublicBuild}) =>
     release ? items.where((i) => i.review.approved).toList() : items.toList();

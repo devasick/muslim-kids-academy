@@ -68,10 +68,10 @@
     }
    ],
    "review": {
-    "status": "draft",
-    "reviewer": null,
-    "date": null,
-    "notes": "Verbatim from quran-json (Uthmani / Saheeh International). Check text and translation choice."
+    "status": "approved",
+    "reviewer": "Asick (app owner)",
+    "date": "2026-12-26",
+    "notes": "Approved for release by the app owner, not by a scholar. Arabic and translation copied from QuranEnc.com; transliteration from quran-json."
    }
   },
   {
@@ -102,10 +102,10 @@
     }
    ],
    "review": {
-    "status": "draft",
-    "reviewer": null,
-    "date": null,
-    "notes": "Verbatim from quran-json (Uthmani / Saheeh International). Check text and translation choice."
+    "status": "approved",
+    "reviewer": "Asick (app owner)",
+    "date": "2026-12-26",
+    "notes": "Approved for release by the app owner, not by a scholar. Arabic and translation copied from QuranEnc.com; transliteration from quran-json."
    }
   },
   {
@@ -144,10 +144,10 @@
     }
    ],
    "review": {
-    "status": "draft",
-    "reviewer": null,
-    "date": null,
-    "notes": "Verbatim from quran-json (Uthmani / Saheeh International). Check text and translation choice."
+    "status": "approved",
+    "reviewer": "Asick (app owner)",
+    "date": "2026-12-26",
+    "notes": "Approved for release by the app owner, not by a scholar. Arabic and translation copied from QuranEnc.com; transliteration from quran-json."
    }
   },
   {
@@ -202,10 +202,10 @@
     }
    ],
    "review": {
-    "status": "draft",
-    "reviewer": null,
-    "date": null,
-    "notes": "Verbatim from quran-json (Uthmani / Saheeh International). Check text and translation choice."
+    "status": "approved",
+    "reviewer": "Asick (app owner)",
+    "date": "2026-12-26",
+    "notes": "Approved for release by the app owner, not by a scholar. Arabic and translation copied from QuranEnc.com; transliteration from quran-json."
    }
   },
   {
@@ -236,10 +236,10 @@
     }
    ],
    "review": {
-    "status": "draft",
-    "reviewer": null,
-    "date": null,
-    "notes": "Verbatim from quran-json (Uthmani / Saheeh International). Check text and translation choice."
+    "status": "approved",
+    "reviewer": "Asick (app owner)",
+    "date": "2026-12-26",
+    "notes": "Approved for release by the app owner, not by a scholar. Arabic and translation copied from QuranEnc.com; transliteration from quran-json."
    }
   },
   {
@@ -287,10 +287,10 @@
     }
    ],
    "review": {
-    "status": "draft",
-    "reviewer": null,
-    "date": null,
-    "notes": "Verbatim from quran-json (Uthmani / Saheeh International). Check text and translation choice."
+    "status": "approved",
+    "reviewer": "Asick (app owner)",
+    "date": "2026-12-26",
+    "notes": "Approved for release by the app owner, not by a scholar. Arabic and translation copied from QuranEnc.com; transliteration from quran-json."
    }
   },
   {
@@ -322,10 +322,10 @@
     }
    ],
    "review": {
-    "status": "draft",
-    "reviewer": null,
-    "date": null,
-    "notes": "Verbatim from quran-json (Uthmani / Saheeh International). Check text and translation choice."
+    "status": "approved",
+    "reviewer": "Asick (app owner)",
+    "date": "2026-12-26",
+    "notes": "Approved for release by the app owner, not by a scholar. Arabic and translation copied from QuranEnc.com; transliteration from quran-json."
    }
   },
   {
@@ -363,10 +363,10 @@
     }
    ],
    "review": {
-    "status": "draft",
-    "reviewer": null,
-    "date": null,
-    "notes": "Verbatim from quran-json (Uthmani / Saheeh International). Check text and translation choice."
+    "status": "approved",
+    "reviewer": "Asick (app owner)",
+    "date": "2026-12-26",
+    "notes": "Approved for release by the app owner, not by a scholar. Arabic and translation copied from QuranEnc.com; transliteration from quran-json."
    }
   },
   {
@@ -409,10 +409,10 @@
     }
    ],
    "review": {
-    "status": "draft",
-    "reviewer": null,
-    "date": null,
-    "notes": "Verbatim from quran-json (Uthmani / Saheeh International). Check text and translation choice."
+    "status": "approved",
+    "reviewer": "Asick (app owner)",
+    "date": "2026-12-26",
+    "notes": "Approved for release by the app owner, not by a scholar. Arabic and translation copied from QuranEnc.com; transliteration from quran-json."
    }
   },
   {
@@ -462,10 +462,10 @@
     }
    ],
    "review": {
-    "status": "draft",
-    "reviewer": null,
-    "date": null,
-    "notes": "Verbatim from quran-json (Uthmani / Saheeh International). Check text and translation choice."
+    "status": "approved",
+    "reviewer": "Asick (app owner)",
+    "date": "2026-12-26",
+    "notes": "Approved for release by the app owner, not by a scholar. Arabic and translation copied from QuranEnc.com; transliteration from quran-json."
    }
   }
  ]

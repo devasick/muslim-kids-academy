@@ -27,7 +27,7 @@ flutter build appbundle --release
 ```
 Output: `build/app/outputs/bundle/release/app-release.aab`.
 
-**Internal testing only:** add `--dart-define=SHOW_DRAFTS=true` so testers can see content that is still awaiting review (shown with a DRAFT ribbon). Without it, release builds hide every unreviewed item, which today includes the Arabic letters. Never upload a `SHOW_DRAFTS` build to closed testing or production. Bump `version:` in `pubspec.yaml` (e.g. `1.0.1+2`) for every upload; the number after `+` must always increase.
+**Internal testing only:** add `--dart-define=SHOW_DRAFTS=true` so testers can see content that is still awaiting review (shown with a DRAFT ribbon). Without it, release builds hide every unreviewed item, which today is everything except Duas and Quran. Never upload a `SHOW_DRAFTS` build to closed testing or production. Bump `version:` in `pubspec.yaml` (e.g. `1.0.1+2`) for every upload; the number after `+` must always increase.
 
 **Or in GitHub Actions**: `.github/workflows/android.yml` builds and tests on every push. Add the repository secrets `KEYSTORE_BASE64` (`base64 -w0 muslim-kids-upload.jks`), `KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD` to get a signed `.aab` as a downloadable artifact.
 
@@ -41,6 +41,6 @@ Output: `build/app/outputs/bundle/release/app-release.aab`.
 ## 4. Before every release
 - [ ] `flutter analyze` and `flutter test` are clean.
 - [ ] All shown religious content is `approved` (drafts are hidden automatically in release builds; check that what remains is enough to be useful).
-- [ ] No "coming soon" tile for a public Production release.
+- [ ] `test/screenshots/public_version_test.dart` pictures looked at; the store listing and screenshots match them. (The owner chose on 2026-12-26 to go public with Duas and Quran only; other sections say "Coming soon".)
 - [ ] Tested on a real low-end Android phone and a tablet.
 - [ ] Privacy policy still matches the app's behaviour.

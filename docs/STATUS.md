@@ -87,3 +87,9 @@ Reviewer spreadsheet: `review/content_review.xlsx` (one tab per section, 190 row
 - 26 duas have a Listen button (Sulayman al-Shuwayhi). *Forgiveness* and *When you sneeze* have none: the reader joins them to the words before.
 - Clip boundaries were checked by speech recognition, not by a person listening. Playback has not been tried on a phone.
 - Everything is still `draft`: permission to use the text is not a review of the app.
+
+## Public version with Duas and Quran only (2026-12-26)
+- The app owner approved the 32 duas and 10 surahs for release, including our titles, hints and transliteration. This is the owner's approval, **not a scholar's review**; each item's `review` field says so.
+- All other sections stay draft and show "Coming soon" to the public. Internal-test builds (`SHOW_DRAFTS`) still open everything.
+- To see the public version: `test/screenshots/public_version_test.dart` (`PUBLIC_PREVIEW`).
+- To open another section: approve its items, then set `published: true` in `lib/core/catalog/modules.dart` (a test checks the two match).

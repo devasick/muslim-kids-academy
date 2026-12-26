@@ -42,7 +42,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get onboardLearnBody =>
-      'Explore Quran, Arabic, duas, Salah and Islamic teachings.';
+      'Explore the Quran, daily duas and Islamic teachings.';
 
   @override
   String get onboardPlayTitle => 'Play';

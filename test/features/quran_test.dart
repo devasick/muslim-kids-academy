@@ -29,7 +29,7 @@ void main() {
     }
   });
 
-  test('release builds hide unreviewed surahs', () => expect(parseQuran(raw, release: true).surahs, isEmpty));
+  test('every surah is approved for release', () => expect(parseQuran(raw, release: true).surahs, hasLength(10)));
 
   test('arabicDigits', () => expect(arabicDigits(114), '١١٤'));
 }

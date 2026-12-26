@@ -63,14 +63,15 @@ class HomeScreen extends ConsumerWidget {
               ]),
               const SizedBox(height: MkaSpace.l),
               _Flow(wide: wide, children: [
-                _FeatureCard(
-                  key: const Key('storyCard'),
-                  color: MkaColors.lavender,
-                  title: l.featuredStory,
-                  body: l.featuredStoryBody,
-                  art: const LanternArt(height: 72),
-                  onTap: () => context.go(Routes.stories),
-                ),
+                if (moduleById('stories')!.available)
+                  _FeatureCard(
+                    key: const Key('storyCard'),
+                    color: MkaColors.lavender,
+                    title: l.featuredStory,
+                    body: l.featuredStoryBody,
+                    art: const LanternArt(height: 72),
+                    onTap: () => context.go(Routes.stories),
+                  ),
                 MkaCard(
                   onTap: () => context.go(Routes.journey),
                   semanticLabel: '${l.yourProgress}: ${l.starsCount(stars)}, ${l.lessonsCount(lessons)}',

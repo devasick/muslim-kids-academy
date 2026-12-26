@@ -3,50 +3,67 @@
 ## Store listing — English
 **App name (≤30):** Muslim Kids Academy
 
-**Short description (≤80):** Learn Arabic letters and Islam through play. Free, no ads, works offline.
+**Short description (≤80):** Daily duas and short surahs for Muslim children. Free, no ads, works offline.
 
 **Full description:**
-Muslim Kids Academy helps children aged 4–12 discover Islam and the Arabic alphabet through gentle, playful learning.
+Muslim Kids Academy helps children aged 4–12 learn everyday duas and short surahs of the Quran, gently and at their own pace.
 
-✨ Learn the Arabic alphabet
-• All 28 letters with their shapes at the beginning, middle and end of a word
-• Trace each letter with your finger and earn stars
-• Short, friendly quizzes with encouraging feedback
+🤲 Daily Duas
+• 32 duas for eating, sleeping, the home, the mosque, travelling and more
+• Arabic text, English meaning and how to say it
+• Listen to 26 of the duas
+• Hide the words and practise from memory to earn stars
 
-🐱 Meet Noor
-A friendly kitten guides your child through every lesson.
+📖 Quran Academy
+• Al-Fatihah and 9 short surahs, verse by verse
+• Arabic text, English meaning (Saheeh International) and how to say it
+• Memorise mode
 
-🌙 Made for children, made with care
-• Completely free, forever. No ads, no in-app purchases, no subscriptions
+🌙 Made for children
+• Completely free. No ads, no in-app purchases, no subscriptions
 • No sign-up, no accounts, no tracking
 • Works fully offline
 • English and Arabic, with full right-to-left support
 • Parents Area protected by a parental gate
 • Large buttons, adjustable text size and a reduced-motion option
 
-📚 Reviewed content
-Religious content is only published after review by qualified teachers. More modules (Daily Duas, Quran, Wudu, Salah, stories and games) are being prepared and will be added in free updates, in sha Allah.
+📚 Sources
+Every dua and surah shows where it comes from. Duas: Hisn al-Muslim by Said bin Ali bin Wahf Al-Qahtani, read by Sulayman al-Shuwayhi (IslamHouse.com). Quran meaning: Noor International Center, version 1.1.2 (QuranEnc.com). Titles, short hints and some pronunciation guides are written by the app team.
 
-A charitable project (Sadaqah Jariyah): authentic Islamic education for every child, everywhere.
+More sections, such as the Arabic alphabet, Wudu, Salah and stories, are marked "Coming soon" in the app and will arrive in free updates, in sha Allah.
+
+A charitable project (Sadaqah Jariyah).
 
 ## Store listing — Arabic
 **الاسم:** أكاديمية الأطفال المسلمين
 
-**وصف قصير:** تعلّم الحروف العربية والإسلام باللعب. مجاني، بلا إعلانات، يعمل دون إنترنت.
+**وصف قصير:** أدعية يومية وسور قصيرة للأطفال المسلمين. مجاني، بلا إعلانات، يعمل دون إنترنت.
 
 **الوصف الكامل:** *(to be reviewed by a native speaker before publishing)*
-أكاديمية الأطفال المسلمين تساعد الأطفال من عمر ٤ إلى ١٢ سنة على اكتشاف الإسلام والحروف العربية من خلال تعلّم لطيف وممتع.
-• الحروف العربية الثمانية والعشرون بأشكالها في أول الكلمة ووسطها وآخرها
-• تتبّع الحروف بالإصبع وجمع النجوم
-• اختبارات قصيرة مع تشجيع لطيف
+أكاديمية الأطفال المسلمين تساعد الأطفال من عمر ٤ إلى ١٢ سنة على تعلّم الأدعية اليومية وسور قصيرة من القرآن الكريم بلطف وعلى مهل.
+• ٣٢ دعاءً للطعام والنوم والبيت والمسجد والسفر وغيرها، مع الاستماع إلى ٢٦ منها
+• سورة الفاتحة وتسع سور قصيرة آيةً آية، مع وضع للحفظ
+• إخفاء الكلمات والتدرّب على الحفظ وجمع النجوم
 • مجاني تمامًا: بلا إعلانات ولا مشتريات ولا اشتراكات
 • بلا تسجيل ولا حسابات ولا تتبّع، ويعمل دون إنترنت
 • ركن للوالدين محمي
-مشروع خيري (صدقة جارية): تعليم إسلامي أصيل لكل طفل في كل مكان.
+المصادر: حصن المسلم لسعيد بن علي بن وهف القحطاني، بصوت سليمان الشويهي (IslamHouse.com). ترجمة المعاني الإنجليزية: Noor International Center، الإصدار 1.1.2 (QuranEnc.com).
+الأقسام الأخرى مكتوب عليها «قريبًا» في التطبيق، وستصل في تحديثات مجانية إن شاء الله.
+مشروع خيري (صدقة جارية).
+
+## Release notes (paste as is)
+```
+<en-US>
+First public version: 32 daily duas (26 with audio) and 10 short surahs. Free, no ads, works offline.
+</en-US>
+<ar>
+أول نسخة عامة: ٣٢ دعاءً يوميًا (٢٦ منها بالصوت) و١٠ سور قصيرة. مجاني، بلا إعلانات، ويعمل دون إنترنت.
+</ar>
+```
 
 ## Category & tags
 - Category: **Education**
-- Tags: Education, Language learning (Arabic), Kids
+- Tags: Education, Kids
 
 ## App content answers
 | Section | Answer |
@@ -65,7 +82,5 @@ A charitable project (Sadaqah Jariyah): authentic Islamic education for every ch
 | Health | No |
 | News app | No |
 
-## Graphics still needed
-- App icon 512×512 (Noor the kitten on emerald, crescent). I can generate it from the in-app art.
-- Feature graphic 1024×500.
-- Screenshots: phone (2–8), 7" tablet, 10" tablet. Generated from `docs/screenshots/` once final content is in.
+## Graphics
+Phone screenshots: `docs/play/phone_1.png` to `phone_5.png`, made by `test/screenshots/store_screenshots_test.dart` from the public version. 7" and 10" tablet pictures are optional and not made yet.

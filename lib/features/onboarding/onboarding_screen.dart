@@ -1,6 +1,7 @@
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/catalog/modules.dart';
 import '../../core/router/app_router.dart';
 import '../../design_system/illustrations/art.dart';
 import '../../design_system/tokens.dart';
@@ -22,8 +23,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     super.dispose();
   }
 
-  void _next() {
-    if (_page == 3) {
+  void _next(bool last) {
+    if (last) {
       context.go(Routes.setup);
       return;
     }
@@ -39,9 +40,11 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     final pages = [
       (MkaColors.mint, l.onboardWelcomeTitle, l.onboardWelcomeBody, const _WelcomeArt()),
       (MkaColors.sky, l.onboardLearnTitle, l.onboardLearnBody, const BookArt(width: 200)),
-      (MkaColors.peach, l.onboardPlayTitle, l.onboardPlayBody, const _PlayArt()),
+      if (moduleById('games')!.available)
+        (MkaColors.peach, l.onboardPlayTitle, l.onboardPlayBody, const _PlayArt()),
       (MkaColors.lavender, l.onboardGrowTitle, l.onboardGrowBody, const _GrowArt()),
     ];
+    final last = _page == pages.length - 1;
     final bg = pages[_page].$1;
     return AnimatedContainer(
       duration: MkaMotion.medium,
@@ -94,8 +97,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 child: SizedBox(
                   width: double.infinity,
                   child: FilledButton(
-                    onPressed: _next,
-                    child: Text(_page == 3 ? l.letsBegin : l.next),
+                    onPressed: () => _next(last),
+                    child: Text(last ? l.letsBegin : l.next),
                   ),
                 ),
               ),

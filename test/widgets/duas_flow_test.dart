@@ -27,7 +27,7 @@ void main() {
     expect(find.text('Bismi l-lāh'), findsOneWidget);
     expect(find.byKey(const Key('listenButton')), findsOneWidget);
     expect(find.textContaining('https://islamhouse.com/en/books/39062/'), findsOneWidget);
-    expect(find.text('DRAFT – not yet reviewed'), findsOneWidget);
+    expect(find.text('DRAFT – not yet reviewed'), findsNothing);
 
     await tester.tap(find.byKey(const Key('favButton')));
     await waitAsync(tester);

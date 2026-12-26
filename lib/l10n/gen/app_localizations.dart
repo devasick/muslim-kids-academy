@@ -161,7 +161,7 @@ abstract class AppLocalizations {
   /// No description provided for @onboardLearnBody.
   ///
   /// In en, this message translates to:
-  /// **'Explore Quran, Arabic, duas, Salah and Islamic teachings.'**
+  /// **'Explore the Quran, daily duas and Islamic teachings.'**
   String get onboardLearnBody;
 
   /// No description provided for @onboardPlayTitle.

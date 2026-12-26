@@ -64,5 +64,5 @@ Add `lib/l10n/app_<code>.arb` with every key from `app_en.arb`, add the option t
 
 ## Religious content policy
 
-No Quran text, hadith, dua or ruling is written from memory. Every religious item carries source references and a review status; anything not approved by a qualified reviewer is excluded from release builds. See [docs/RELIGIOUS_REVIEW_CHECKLIST.md](docs/RELIGIOUS_REVIEW_CHECKLIST.md).
+No Quran text, hadith, dua or ruling is written from memory. Every religious item carries source references and a review status; anything not approved is excluded from release builds. Duas and Quran were approved by the app owner on 2026-12-26, not by a scholar. See [docs/RELIGIOUS_REVIEW_CHECKLIST.md](docs/RELIGIOUS_REVIEW_CHECKLIST.md).
 # muslim-kids-academy

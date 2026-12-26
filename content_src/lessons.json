@@ -685,10 +685,11 @@
      "quote": {
       "hisn": [
        8,
-       0
+       12,
+       "24"
       ],
-      "ar": "بِسْمِ اللَّهِ",
-      "en": "In the name of Allah."
+      "ar": "بِاسْمِ اللّٰهِ",
+      "en": "In the Name of Allāh."
      }
     },
     {
@@ -1250,11 +1251,12 @@
      },
      "quote": {
       "hisn": [
-       95,
-       0
+       28,
+       106,
+       "98"
       ],
-      "ar": "اللَّهُ أَكْبَرُ",
-      "en": "Allah is the greatest"
+      "ar": "اللّٰهُ أَكْبَرُ",
+      "en": "Allah is the Greatest."
      }
     },
     {
@@ -1281,10 +1283,11 @@
      "quote": {
       "hisn": [
        17,
-       0
+       33,
+       "40-41"
       ],
-      "ar": "سُبْحانَ رَبِّيَ الْعَظِيمِ",
-      "en": "How perfect my Lord is, The Supreme."
+      "ar": "سُبْحَانَ رَبِّيَ العَظِيمِ",
+      "en": "Exalted is my Lord, the Most Great."
      }
     },
     {
@@ -1300,10 +1303,11 @@
      "quote": {
       "hisn": [
        18,
-       0
+       38,
+       "42"
       ],
-      "ar": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
-      "en": "May Allah answer he who praises Him."
+      "ar": "سَمِعَ اللّٰهُ لِمَنْ حَمِدَهُ",
+      "en": "Allah hears the one who praises Him."
      }
     },
     {
@@ -1319,10 +1323,11 @@
      "quote": {
       "hisn": [
        19,
-       0
+       41,
+       "44"
       ],
       "ar": "سُبْحَانَ رَبِّيَ الأَعْلَى",
-      "en": "How perfect my Lord is, The Most High."
+      "en": "Glory is to my Lord, the Most High."
      }
     },
     {
@@ -1338,10 +1343,11 @@
      "quote": {
       "hisn": [
        20,
-       0
+       48,
+       "47"
       ],
-      "ar": "رَبِّ اغْفِرْ لِي",
-      "en": "My Lord forgive me"
+      "ar": "رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي",
+      "en": "My Lord, forgive me. My Lord, forgive me."
      }
     },
     {
@@ -1469,7 +1475,7 @@
        0,
        8
       ],
-      "en": "The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people"
+      "en": "The month of Ramaḍān [is that] in which was revealed the Qur’ān, a guidance for the people"
      }
     },
     {

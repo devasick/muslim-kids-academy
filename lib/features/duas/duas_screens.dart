@@ -10,6 +10,7 @@ import '../../design_system/widgets/widgets.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../arabic/arabic_screens.dart';
 import '../hubs/module_screen.dart';
+import 'dua_audio.dart';
 import 'duas.dart';
 
 const kDuaType = 'dua';
@@ -211,11 +212,17 @@ class _DuaDetailScreenState extends ConsumerState<DuaDetailScreen> {
                 ),
               ),
               const SizedBox(height: MkaSpace.m),
+              if (d.audio != null) ...[
+                Center(child: DuaAudioButton(asset: d.audio!)),
+                const SizedBox(height: MkaSpace.m),
+              ],
               if (!_hidden) ...[
                 _Labeled(l.howToSay, d.translit, italic: true),
                 if (!_ar(context)) _Labeled(l.meaning, d.english),
               ],
               _Labeled(l.sourceLabel, d.quranic ? '${l.fromQuran} ${d.source.ref}' : '${d.source.title}: ${d.source.ref}'),
+              if (d.source.creditLines.isNotEmpty) _Credit(d.source.creditLines),
+              if (d.audioSource != null) _Labeled(l.audioLabel, d.audioSource!.creditLines),
               const SizedBox(height: MkaSpace.m),
               // Practice: hide the words and say it from memory.
               MkaCard(
@@ -248,27 +255,39 @@ class _DuaDetailScreenState extends ConsumerState<DuaDetailScreen> {
                   ]),
                 ]),
               ),
-              const SizedBox(height: MkaSpace.m),
               // For parents and reviewers: the complete passage this dua is taken from.
-              Theme(
-                data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
-                child: ExpansionTile(
-                  key: const Key('fullSource'),
-                  title: Text(l.fullSourceText, style: t.titleSmall),
-                  childrenPadding: const EdgeInsets.all(MkaSpace.m),
-                  children: [
-                    Text(d.sourceAr, textDirection: TextDirection.rtl, style: duaArabicStyle(d, 20)),
-                    const SizedBox(height: MkaSpace.s),
-                    Text(d.sourceEn, style: t.bodyMedium),
-                  ],
+              if (d.sourceAr != null) ...[
+                const SizedBox(height: MkaSpace.m),
+                Theme(
+                  data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+                  child: ExpansionTile(
+                    key: const Key('fullSource'),
+                    title: Text(l.fullSourceText, style: t.titleSmall),
+                    childrenPadding: const EdgeInsets.all(MkaSpace.m),
+                    children: [
+                      Text(d.sourceAr!, textDirection: TextDirection.rtl, style: duaArabicStyle(d, 20)),
+                      const SizedBox(height: MkaSpace.s),
+                      Text(d.sourceEn!, style: t.bodyMedium),
+                    ],
+                  ),
                 ),
-              ),
+              ],
             ]),
           ),
         );
       }),
     );
   }
+}
+
+class _Credit extends StatelessWidget {
+  const _Credit(this.text);
+  final String text;
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.only(bottom: MkaSpace.m),
+        child: Text(text, textDirection: TextDirection.ltr, style: Theme.of(context).textTheme.bodySmall),
+      );
 }
 
 class _Labeled extends StatelessWidget {

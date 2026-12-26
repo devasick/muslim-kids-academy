@@ -4,14 +4,20 @@ enum ReviewStatus { draft, inReview, approved }
 
 /// Where a piece of content comes from (book + number, Quran surah:ayah, URL…).
 class SourceRef {
-  const SourceRef({required this.type, required this.title, this.ref, this.url});
+  const SourceRef({required this.type, required this.title, this.ref, this.url, this.credit});
   final String type;
   final String title;
   final String? ref;
   final String? url;
 
+  /// Attribution line the publisher asked for, shown word-for-word.
+  final String? credit;
+
   factory SourceRef.fromJson(Map<String, dynamic> j) => SourceRef(
-      type: j['type'] as String, title: j['title'] as String, ref: j['ref'] as String?, url: j['url'] as String?);
+      type: j['type'] as String, title: j['title'] as String, ref: j['ref'] as String?, url: j['url'] as String?, credit: j['credit'] as String?);
+
+  /// The publisher's line, then the page it came from.
+  String get creditLines => [credit, url].nonNulls.join('\n');
 }
 
 class Review {

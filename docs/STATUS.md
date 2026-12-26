@@ -79,3 +79,11 @@ Reviewer spreadsheet: `review/content_review.xlsx` (one tab per section, 190 row
 - No audio anywhere (no licensed recitation or pronunciation audio yet).
 - Not run on a real device by us; the owner's internal-test install is the first device run.
 - Licences to confirm before production: Saheeh International translation, Hisn al-Muslim English text, 99 Names dataset (see `CONTENT_ATTRIBUTION.md`).
+
+## IslamHouse.com / QuranEnc.com content (2026-12-26)
+
+- 28 duas now use the text of the IslamHouse English Hisn al-Muslim (each complete, with its transliteration); mosque and riding duas are longer than before.
+- 10 surahs, 4 Quranic duas and lesson quotes use Saheeh International 1.1.2 from QuranEnc.com, with its footnotes.
+- 26 duas have a Listen button (Sulayman al-Shuwayhi). *Forgiveness* and *When you sneeze* have none: the reader joins them to the words before.
+- Clip boundaries were checked by speech recognition, not by a person listening. Playback has not been tried on a phone.
+- Everything is still `draft`: permission to use the text is not a review of the app.

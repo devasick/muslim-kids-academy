@@ -1,41 +1,38 @@
 """Build assets/content/lessons/lessons.json from content_src/lessons.json.
 
 Every quote names its source; this script copies the exact text from the source data
-(Quran: quran-json Uthmani + Saheeh International; Hisn al-Muslim: azkar API) and fails if an
-excerpt is not word-for-word in its source.
+(Quran: QuranEnc.com, Uthmani + Saheeh International; Hisn al-Muslim: the IslamHouse.com PDF, whose
+Arabic is compared by eye) and fails if an excerpt is not word-for-word in its source.
+See build_duas.py for the download links.
 
-Usage: python3 tool/build_lessons.py <azkar-api-dir> <quran-json-dist-dir>
+Usage: python3 tool/build_lessons.py <book.pdf> <dir with QuranEnc q<n>.json>
 """
 import json
 import pathlib
 import sys
 
 from excerpt import need, previous_reviews
+from publishers import HISN, SAHEEH, Book, footnotes, verse
 
-HISN, QURAN = map(pathlib.Path, sys.argv[1:3])
+BOOK, QURAN = Book(sys.argv[1]), pathlib.Path(sys.argv[2])
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-ar = {c['id']: c for c in json.loads((HISN / 'data/ar.json').read_text())}
-en = {c['id']: c for c in json.loads((HISN / 'data/en.json').read_text())}
-
-
-def verse(ref):
-    s, v = map(int, ref.split(':'))
-    return next(x for x in json.loads((QURAN / f'chapters/en/{s}.json').read_text())['verses'] if x['id'] == v)
 
 
 def resolve(q, where):
     if 'quran' in q:
-        v = verse(q['quran'])
+        v = verse(QURAN, q['quran'])
         if 'words' in q:
             a, b = q['words']
-            text = ' '.join(v['text'].split(' ')[a:b])
+            text = ' '.join(v['arabic_text'].split(' ')[a:b])
             trans = need(q['en'], v['translation'], where)
         else:
-            text, trans = v['text'], v['translation']
-        return dict(ar=text, en=trans, ref=q['quran'], quranic=True)
-    c, i = q['hisn']
-    return dict(ar=need(q['ar'], ar[c]['array'][i]['text'], where), en=need(q['en'], en[c]['array'][i]['text'], where),
-                ref=f"Hisn al-Muslim: {en[c]['category']}, chapter {c}", quranic=False)
+            text, trans = v['arabic_text'], v['translation']
+        credit = '\n'.join(filter(None, [footnotes(v, trans), SAHEEH['credit']]))
+        return dict(ar=text, en=trans, ref=q['quran'], quranic=True, credit=credit)
+    chapter, number, page = q['hisn']
+    BOOK.check(q['en'], page, where)
+    return dict(ar=q['ar'], en=q['en'], ref=f"{HISN['title']}, chapter {chapter}, no. {number}", quranic=False,
+                credit=f"{HISN['credit']}\n{HISN['url']}")
 
 
 src = json.loads((ROOT / 'content_src/lessons.json').read_text())

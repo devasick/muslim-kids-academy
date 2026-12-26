@@ -305,7 +305,7 @@ abstract class AppLocalizations {
   /// No description provided for @audioLabel.
   ///
   /// In en, this message translates to:
-  /// **'Sound'**
+  /// **'Audio'**
   String get audioLabel;
 
   /// No description provided for @narrationLabel.
@@ -860,6 +860,24 @@ abstract class AppLocalizations {
   /// **'Source'**
   String get sourceLabel;
 
+  /// No description provided for @translationNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Translator’s notes (for parents and teachers)'**
+  String get translationNotes;
+
+  /// No description provided for @listen.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen'**
+  String get listen;
+
+  /// No description provided for @stopAudio.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop'**
+  String get stopAudio;
+
   /// No description provided for @fromQuran.
   ///
   /// In en, this message translates to:
@@ -953,7 +971,7 @@ abstract class AppLocalizations {
   /// No description provided for @quranSourceNote.
   ///
   /// In en, this message translates to:
-  /// **'Arabic: Uthmani script (King Fahd Complex). English meaning: Saheeh International.'**
+  /// **'Arabic: Uthmani script (King Fahd Complex).'**
   String get quranSourceNote;
 
   /// No description provided for @nameNumber.

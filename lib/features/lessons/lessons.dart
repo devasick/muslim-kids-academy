@@ -15,11 +15,14 @@ class Tr {
 }
 
 class Quote {
-  const Quote(this.ar, this.en, this.ref, this.quranic);
+  const Quote(this.ar, this.en, this.ref, this.quranic, this.credit);
   final String ar;
   final String en;
   final String ref;
   final bool quranic;
+
+  /// Attribution (and any footnotes) shown under the reference.
+  final String credit;
 }
 
 class LessonPage {
@@ -85,6 +88,7 @@ class Lesson implements Reviewable {
                   p['quote']['en'] as String,
                   p['quote']['ref'] as String,
                   p['quote']['quranic'] as bool,
+                  p['quote']['credit'] as String,
                 ),
         ),
     ],

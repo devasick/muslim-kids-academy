@@ -19,6 +19,16 @@ void main() {
     expect(b.byNumber(112)!.bismillahHeader, isTrue);
   });
 
+  test('translation names its publisher and version, and every footnote number has its note', () {
+    final b = parseQuran(raw, release: false);
+    expect(b.translationSource!.credit, 'Noor International Center, version 1.1.2. Source: QuranEnc.com');
+    for (final v in [b.bismillah, for (final s in b.surahs) ...s.verses]) {
+      for (final m in RegExp(r'\[\d+\]').allMatches(v.translation)) {
+        expect(v.notes, contains(m[0]!));
+      }
+    }
+  });
+
   test('release builds hide unreviewed surahs', () => expect(parseQuran(raw, release: true).surahs, isEmpty));
 
   test('arabicDigits', () => expect(arabicDigits(114), '١١٤'));

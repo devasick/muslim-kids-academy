@@ -21,15 +21,15 @@ void main() {
     expect(find.byType(SurahScreen), findsOneWidget);
     expect(find.byKey(const Key('bismillah')), findsOneWidget);
     await tester.scrollUntilVisible(find.byKey(const Key('verse_1')), 200, scrollable: mainScroll);
-    expect(find.textContaining('Say, "He is Allah'), findsOneWidget);
+    expect(find.textContaining('Say, "He is Allāh'), findsOneWidget);
 
     await tester.tap(find.byKey(const Key('toggleMemorize')));
     await tester.pumpAndSettle();
-    expect(find.textContaining('Say, "He is Allah'), findsNothing);
+    expect(find.textContaining('Say, "He is Allāh'), findsNothing);
     await tester.ensureVisible(find.byKey(const Key('verse_1')));
     await tester.tap(find.byKey(const Key('verse_1')));
     await tester.pumpAndSettle();
-    expect(find.textContaining('Say, "He is Allah'), findsOneWidget);
+    expect(find.textContaining('Say, "He is Allāh'), findsOneWidget);
 
     await tester.ensureVisible(find.byKey(const Key('recitedButton')));
     await tester.pumpAndSettle();

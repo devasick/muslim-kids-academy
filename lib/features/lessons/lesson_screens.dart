@@ -288,6 +288,8 @@ class _QuoteCard extends StatelessWidget {
           ],
           const SizedBox(height: MkaSpace.xs),
           Text(q.quranic ? '${l.fromQuran} ${q.ref}' : q.ref, textAlign: TextAlign.center, style: t.labelMedium),
+          if (!_ar(context) || !q.quranic)
+            Text(q.credit, textAlign: TextAlign.center, textDirection: TextDirection.ltr, style: t.bodySmall),
         ],
       ),
     );

@@ -29,8 +29,8 @@ void registerContentLicenses() {
       ('Nunito font', 'assets/fonts/Nunito-OFL.txt'),
       ('Noto Naskh Arabic font', 'assets/fonts/NotoNaskhArabic-OFL.txt'),
       ('Amiri Quran font', 'assets/fonts/AmiriQuran-OFL.txt'),
-      ('Hisn al-Muslim text (islamic-pro-azkar-api)', 'assets/licenses/azkar-api-MIT.txt'),
-      ('Quran text and translation (quran-json)', 'assets/licenses/quran-json-CC-BY-SA-4.0.txt'),
+      ('IslamHouse.com and QuranEnc.com content', 'assets/licenses/islamhouse-quranenc.txt'),
+      ('Surah names and transliteration (quran-json)', 'assets/licenses/quran-json-CC-BY-SA-4.0.txt'),
     ]) {
       yield LicenseEntryWithLineBreaks([pkg], await rootBundle.loadString(file));
     }

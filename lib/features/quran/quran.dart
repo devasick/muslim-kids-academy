@@ -6,14 +6,18 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/content/provenance.dart';
 
 class Verse {
-  const Verse(this.n, this.text, this.translation, this.translit);
+  const Verse(this.n, this.text, this.translation, this.translit, [this.notes]);
   final int n;
   final String text;
   final String translation;
   final String translit;
 
+  /// The translation's own footnotes, matching the [numbers] in its text.
+  final String? notes;
+
   factory Verse.fromJson(Map<String, dynamic> j) =>
-      Verse(j['n'] as int, j['text'] as String, j['translation'] as String, j['translit'] as String);
+      Verse(j['n'] as int, j['text'] as String, j['translation'] as String, j['translit'] as String,
+          j['notes'] as String?);
 }
 
 class Surah implements Reviewable {
@@ -47,9 +51,10 @@ class Surah implements Reviewable {
 }
 
 class QuranBook {
-  const QuranBook(this.bismillah, this.surahs);
+  const QuranBook(this.bismillah, this.surahs, {this.translationSource});
   final Verse bismillah;
   final List<Surah> surahs;
+  final SourceRef? translationSource;
   Surah? byNumber(int n) => surahs.where((s) => s.number == n).firstOrNull;
 }
 
@@ -57,8 +62,11 @@ QuranBook parseQuran(String json, {bool? release}) {
   final j = jsonDecode(json) as Map<String, dynamic>;
   final b = j['bismillah'] as Map<String, dynamic>;
   final all = [for (final s in j['surahs'] as List) Surah.fromJson(s as Map<String, dynamic>)];
-  return QuranBook(Verse(0, b['text'] as String, b['translation'] as String, b['translit'] as String),
-      release == null ? publishable(all) : publishable(all, release: release));
+  return QuranBook(Verse(0, b['text'] as String, b['translation'] as String, b['translit'] as String, b['notes'] as String?),
+      release == null ? publishable(all) : publishable(all, release: release),
+      translationSource: j['translation_source'] == null
+          ? null
+          : SourceRef.fromJson(j['translation_source'] as Map<String, dynamic>));
 }
 
 /// Eastern Arabic digits for verse-end markers.

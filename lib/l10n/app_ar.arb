@@ -127,6 +127,10 @@
   "howToSay": "طريقة النطق بالحروف اللاتينية",
   "meaning": "المعنى",
   "sourceLabel": "المصدر",
+  "translationNotes": "حواشي الترجمة (للوالدين والمعلمين)",
+  "listen": "استمع",
+  "stopAudio": "إيقاف",
+  "audioLabel": "الصوت",
   "fromQuran": "القرآن الكريم",
   "repeatTimes": "قُلها {count} مرات",
   "@repeatTimes": {

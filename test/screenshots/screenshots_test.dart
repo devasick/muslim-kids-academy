@@ -101,6 +101,8 @@ void main() {
         ('/learn/duas', 'duas'),
         ('/learn/duas/after_eating', 'dua_hisn'),
         ('/learn/duas/parents_mercy', 'dua_quran'),
+        ('/learn/duas/riding', 'dua_riding'),
+        ('/learn/duas/entering_mosque', 'dua_mosque'),
         ('/learn/quran', 'quran'),
         ('/learn/quran/112', 'surah_112'),
         ('/learn/quran/1', 'surah_1'),

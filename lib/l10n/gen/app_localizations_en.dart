@@ -119,7 +119,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get audioLabel => 'Sound';
+  String get audioLabel => 'Audio';
 
   @override
   String get narrationLabel => 'Read-aloud narration';
@@ -435,6 +435,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sourceLabel => 'Source';
 
   @override
+  String get translationNotes =>
+      'Translator’s notes (for parents and teachers)';
+
+  @override
+  String get listen => 'Listen';
+
+  @override
+  String get stopAudio => 'Stop';
+
+  @override
   String get fromQuran => 'Quran';
 
   @override
@@ -496,8 +506,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get surahLearned => 'MashaAllah! You learned this surah.';
 
   @override
-  String get quranSourceNote =>
-      'Arabic: Uthmani script (King Fahd Complex). English meaning: Saheeh International.';
+  String get quranSourceNote => 'Arabic: Uthmani script (King Fahd Complex).';
 
   @override
   String nameNumber(int count) {

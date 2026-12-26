@@ -43,10 +43,11 @@
       "ar": "أن نصلي خمس مرات كل يوم."
      },
      "quote": {
-      "ar": "وَأَقِيمُواْ ٱلصَّلَوٰةَ وَءَاتُواْ ٱلزَّكَوٰةَ وَٱرۡكَعُواْ مَعَ ٱلرَّـٰكِعِينَ",
-      "en": "And establish prayer and give zakah and bow with those who bow [in worship and obedience]",
+      "ar": "وَأَقِيمُواْ ٱلصَّلَوٰةَ وَءَاتُواْ ٱلزَّكَوٰةَ وَٱرۡكَعُواْ مَعَ ٱلرَّٰكِعِينَ",
+      "en": "And establish prayer and give zakāh[24] and bow with those who bow [in worship and obedience].",
       "ref": "2:43",
-      "quranic": true
+      "quranic": true,
+      "credit": "[24] An annual expenditure for the benefit of the Islāmic community (see 9:60) required of those Muslims who have excess wealth. Prayer and zakāh are among the pillars of Islām.\nNoor International Center, version 1.1.2. Source: QuranEnc.com"
      }
     },
     {
@@ -346,9 +347,10 @@
      },
      "quote": {
       "ar": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
-      "en": "Say, \"He is Allah, [who is] One",
+      "en": "Say, \"He is Allāh, [who is] One,[2011]",
       "ref": "112:1",
-      "quranic": true
+      "quranic": true,
+      "credit": "[2011] Alone, without another, indivisible with absolute and permanent unity and distinct from all else. The one and only true deity, unique in His essence, attributes and deeds.\nNoor International Center, version 1.1.2. Source: QuranEnc.com"
      }
     },
     {
@@ -489,9 +491,10 @@
      },
      "quote": {
       "ar": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا",
-      "en": "Muhammad is not the father of [any] one of your men, but [he is] the Messenger of Allah and last of the prophets. And ever is Allah, of all things, Knowing",
+      "en": "Muḥammad is not the father of [any] one of your men, but [he is] the Messenger of Allāh and seal [i.e., last] of the prophets. And ever is Allāh, of all things, Knowing.",
       "ref": "33:40",
-      "quranic": true
+      "quranic": true,
+      "credit": "Noor International Center, version 1.1.2. Source: QuranEnc.com"
      }
     },
     {
@@ -598,10 +601,11 @@
       "ar": "قبل أن نصلي نغسل أعضاء من جسمنا بطريقة خاصة، وهذا هو الوضوء."
      },
      "quote": {
-      "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِذَا قُمۡتُمۡ إِلَى ٱلصَّلَوٰةِ فَٱغۡسِلُواْ وُجُوهَكُمۡ وَأَيۡدِيَكُمۡ إِلَى ٱلۡمَرَافِقِ وَٱمۡسَحُواْ بِرُءُوسِكُمۡ وَأَرۡجُلَكُمۡ إِلَى ٱلۡكَعۡبَيۡنِۚ",
+      "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِذَا قُمۡتُمۡ إِلَى ٱلصَّلَوٰةِ فَٱغۡسِلُواْ وُجُوهَكُمۡ وَأَيۡدِيَكُمۡ إِلَى ٱلۡمَرَافِقِ وَٱمۡسَحُواْ بِرُءُوسِكُمۡ وَأَرۡجُلَكُمۡ إِلَى ٱلۡكَعۡبَيۡنِۚ",
       "en": "O you who have believed, when you rise to [perform] prayer, wash your faces and your forearms to the elbows and wipe over your heads and wash your feet to the ankles",
       "ref": "5:6",
-      "quranic": true
+      "quranic": true,
+      "credit": "Noor International Center, version 1.1.2. Source: QuranEnc.com"
      }
     },
     {
@@ -720,10 +724,11 @@
       "ar": "انوِ في قلبك أنك تتوضأ، وقل: بسم الله."
      },
      "quote": {
-      "ar": "بِسْمِ اللَّهِ",
-      "en": "In the name of Allah.",
-      "ref": "Hisn al-Muslim: What to say before performing ablution, chapter 8",
-      "quranic": false
+      "ar": "بِاسْمِ اللّٰهِ",
+      "en": "In the Name of Allāh.",
+      "ref": "Fortress of the Muslim (Hisn al-Muslim), chapter 8, no. 12",
+      "quranic": false,
+      "credit": "Said bin Ali bin Wahf Al-Qahtani. Source: IslamHouse.com\nhttps://islamhouse.com/en/books/39062/"
      }
     },
     {
@@ -1308,10 +1313,11 @@
       "ar": "قف مستقبلًا القبلة، وارفع يديك وقل: الله أكبر."
      },
      "quote": {
-      "ar": "اللَّهُ أَكْبَرُ",
-      "en": "Allah is the greatest",
-      "ref": "Hisn al-Muslim: Invocation for riding in a vehicle or on an animal, chapter 95",
-      "quranic": false
+      "ar": "اللّٰهُ أَكْبَرُ",
+      "en": "Allah is the Greatest.",
+      "ref": "Fortress of the Muslim (Hisn al-Muslim), chapter 28, no. 106",
+      "quranic": false,
+      "credit": "Said bin Ali bin Wahf Al-Qahtani. Source: IslamHouse.com\nhttps://islamhouse.com/en/books/39062/"
      }
     },
     {
@@ -1336,10 +1342,11 @@
       "ar": "قل: الله أكبر، واركع واضعًا يديك على ركبتيك وظهرك مستوٍ، وقل:"
      },
      "quote": {
-      "ar": "سُبْحانَ رَبِّيَ الْعَظِيمِ",
-      "en": "How perfect my Lord is, The Supreme.",
-      "ref": "Hisn al-Muslim: Invocations during Ruki' (bowing in prayer), chapter 17",
-      "quranic": false
+      "ar": "سُبْحَانَ رَبِّيَ العَظِيمِ",
+      "en": "Exalted is my Lord, the Most Great.",
+      "ref": "Fortress of the Muslim (Hisn al-Muslim), chapter 17, no. 33",
+      "quranic": false,
+      "credit": "Said bin Ali bin Wahf Al-Qahtani. Source: IslamHouse.com\nhttps://islamhouse.com/en/books/39062/"
      }
     },
     {
@@ -1353,10 +1360,11 @@
       "ar": "ارفع من الركوع وقل:"
      },
      "quote": {
-      "ar": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
-      "en": "May Allah answer he who praises Him.",
-      "ref": "Hisn al-Muslim: Invocations for rising from the Ruki', chapter 18",
-      "quranic": false
+      "ar": "سَمِعَ اللّٰهُ لِمَنْ حَمِدَهُ",
+      "en": "Allah hears the one who praises Him.",
+      "ref": "Fortress of the Muslim (Hisn al-Muslim), chapter 18, no. 38",
+      "quranic": false,
+      "credit": "Said bin Ali bin Wahf Al-Qahtani. Source: IslamHouse.com\nhttps://islamhouse.com/en/books/39062/"
      }
     },
     {
@@ -1370,10 +1378,11 @@
       "ar": "قل: الله أكبر، واسجد على جبهتك وأنفك وكفيك وركبتيك وأطراف قدميك، وقل:"
      },
      "quote": {
-      "ar": "سُبْحَانَ رَبِّيَ الأَعْلَى",
-      "en": "How perfect my Lord is, The Most High.",
-      "ref": "Hisn al-Muslim: Invocations during Sujood, chapter 19",
-      "quranic": false
+      "ar": "سُبْحَانَ رَبِّيَ الأَعْلَى",
+      "en": "Glory is to my Lord, the Most High.",
+      "ref": "Fortress of the Muslim (Hisn al-Muslim), chapter 19, no. 41",
+      "quranic": false,
+      "credit": "Said bin Ali bin Wahf Al-Qahtani. Source: IslamHouse.com\nhttps://islamhouse.com/en/books/39062/"
      }
     },
     {
@@ -1387,10 +1396,11 @@
       "ar": "اجلس وقل:"
      },
      "quote": {
-      "ar": "رَبِّ اغْفِرْ لِي",
-      "en": "My Lord forgive me",
-      "ref": "Hisn al-Muslim: Invocations for sitting between two prostrations, chapter 20",
-      "quranic": false
+      "ar": "رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي",
+      "en": "My Lord, forgive me. My Lord, forgive me.",
+      "ref": "Fortress of the Muslim (Hisn al-Muslim), chapter 20, no. 48",
+      "quranic": false,
+      "credit": "Said bin Ali bin Wahf Al-Qahtani. Source: IslamHouse.com\nhttps://islamhouse.com/en/books/39062/"
      }
     },
     {
@@ -1520,9 +1530,10 @@
      },
      "quote": {
       "ar": "شَهۡرُ رَمَضَانَ ٱلَّذِيٓ أُنزِلَ فِيهِ ٱلۡقُرۡءَانُ هُدٗى لِّلنَّاسِ",
-      "en": "The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people",
+      "en": "The month of Ramaḍān [is that] in which was revealed the Qur’ān, a guidance for the people",
       "ref": "2:185",
-      "quranic": true
+      "quranic": true,
+      "credit": "Noor International Center, version 1.1.2. Source: QuranEnc.com"
      }
     },
     {
@@ -1536,10 +1547,11 @@
       "ar": "لا يأكل المسلمون الكبار ولا يشربون من الفجر حتى غروب الشمس، والأطفال يتدربون شيئًا فشيئًا."
      },
      "quote": {
-      "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُتِبَ عَلَيۡكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبۡلِكُمۡ لَعَلَّكُمۡ تَتَّقُونَ",
-      "en": "O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous",
+      "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُتِبَ عَلَيۡكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبۡلِكُمۡ لَعَلَّكُمۡ تَتَّقُونَ",
+      "en": "O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous -",
       "ref": "2:183",
-      "quranic": true
+      "quranic": true,
+      "credit": "Noor International Center, version 1.1.2. Source: QuranEnc.com"
      }
     },
     {
@@ -1658,9 +1670,10 @@
      },
      "quote": {
       "ar": "لَيۡلَةُ ٱلۡقَدۡرِ خَيۡرٞ مِّنۡ أَلۡفِ شَهۡرٖ",
-      "en": "The Night of Decree is better than a thousand months",
+      "en": "The Night of Decree is better than a thousand months.",
       "ref": "97:3",
-      "quranic": true
+      "quranic": true,
+      "credit": "Noor International Center, version 1.1.2. Source: QuranEnc.com"
      }
     },
     {
@@ -1905,9 +1918,10 @@
      },
      "quote": {
       "ar": "وَإِذَا حُيِّيتُم بِتَحِيَّةٖ فَحَيُّواْ بِأَحۡسَنَ مِنۡهَآ أَوۡ رُدُّوهَآۗ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَيۡءٍ حَسِيبًا",
-      "en": "And when you are greeted with a greeting, greet [in return] with one better than it or [at least] return it [in a like manner]. Indeed, Allah is ever, over all things, an Accountant",
+      "en": "And when you are greeted with a greeting, greet [in return] with one better than it or [at least] return it [in a like manner]. Indeed Allāh is ever, over all things, an Accountant.",
       "ref": "4:86",
-      "quranic": true
+      "quranic": true,
+      "credit": "Noor International Center, version 1.1.2. Source: QuranEnc.com"
      }
     },
     {
@@ -2017,7 +2031,8 @@
       "ar": "وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ",
       "en": "and to parents, good treatment",
       "ref": "17:23",
-      "quranic": true
+      "quranic": true,
+      "credit": "Noor International Center, version 1.1.2. Source: QuranEnc.com"
      }
     },
     {
@@ -2180,9 +2195,10 @@
      },
      "quote": {
       "ar": "وَلَا تُصَعِّرۡ خَدَّكَ لِلنَّاسِ وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٖ",
-      "en": "And do not turn your cheek [in contempt] toward people and do not walk through the earth exultantly. Indeed, Allah does not like everyone self-deluded and boastful",
+      "en": "And do not turn your cheek [in contempt] toward people[1164] and do not walk through the earth exultantly. Indeed, Allāh does not like everyone self-deluded and boastful.",
       "ref": "31:18",
-      "quranic": true
+      "quranic": true,
+      "credit": "[1164] Rather, respect them by directing your face and attention to them.\nNoor International Center, version 1.1.2. Source: QuranEnc.com"
      }
     }
    ],

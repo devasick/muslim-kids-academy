@@ -439,6 +439,15 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sourceLabel => 'المصدر';
 
   @override
+  String get translationNotes => 'حواشي الترجمة (للوالدين والمعلمين)';
+
+  @override
+  String get listen => 'استمع';
+
+  @override
+  String get stopAudio => 'إيقاف';
+
+  @override
   String get fromQuran => 'القرآن الكريم';
 
   @override

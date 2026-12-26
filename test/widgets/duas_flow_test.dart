@@ -24,7 +24,9 @@ void main() {
     await waitAsync(tester);
     expect(find.byType(DuaDetailScreen), findsOneWidget);
     expect(find.text('Before eating'), findsOneWidget);
-    expect(find.text('Bismillah'), findsOneWidget);
+    expect(find.text('Bismi l-lāh'), findsOneWidget);
+    expect(find.byKey(const Key('listenButton')), findsOneWidget);
+    expect(find.textContaining('https://islamhouse.com/en/books/39062/'), findsOneWidget);
     expect(find.text('DRAFT – not yet reviewed'), findsOneWidget);
 
     await tester.tap(find.byKey(const Key('favButton')));
@@ -33,11 +35,12 @@ void main() {
     final favs = await tester.runAsync(() => app.db.watchFavoriteIds(profile, kDuaType).first);
     expect(favs, {'before_eating'});
 
+    await tester.scrollUntilVisible(find.byKey(const Key('hideButton')), 200, scrollable: mainScroll);
     await tester.ensureVisible(find.byKey(const Key('hideButton')));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('hideButton')));
     await tester.pumpAndSettle();
-    expect(find.text('Bismillah'), findsNothing);
+    expect(find.text('Bismi l-lāh'), findsNothing);
     for (var i = 0; i < kPracticeTarget; i++) {
       await tester.tap(find.byKey(const Key('saidItButton')));
       await tester.pump();

@@ -206,6 +206,10 @@
   "howToSay": "How to say it",
   "meaning": "Meaning",
   "sourceLabel": "Source",
+  "translationNotes": "Translator’s notes (for parents and teachers)",
+  "listen": "Listen",
+  "stopAudio": "Stop",
+  "audioLabel": "Audio",
   "fromQuran": "Quran",
   "repeatTimes": "Say it {count} times",
   "@repeatTimes": {
@@ -249,7 +253,7 @@
   "memorizeHelp": "Say each verse from memory, then tap it to check.",
   "iRecitedIt": "I can recite it!",
   "surahLearned": "MashaAllah! You learned this surah.",
-  "quranSourceNote": "Arabic: Uthmani script (King Fahd Complex). English meaning: Saheeh International.",
+  "quranSourceNote": "Arabic: Uthmani script (King Fahd Complex).",
   "nameNumber": "Name {count} of 99",
   "@nameNumber": {
     "placeholders": {

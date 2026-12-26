@@ -228,8 +228,26 @@ class _SurahScreenState extends ConsumerState<SurahScreen> {
                         label: Text(l.iRecitedIt),
                       ),
               ),
+              if (_translation && !_ar(context))
+                ExpansionTile(
+                  key: const Key('translationNotes'),
+                  shape: const Border(),
+                  title: Text(l.translationNotes, style: t.titleSmall),
+                  childrenPadding: const EdgeInsets.all(MkaSpace.m),
+                  children: [
+                    for (final v in [if (s.bismillahHeader) book.bismillah, ...s.verses])
+                      if (v.notes != null)
+                        Padding(
+                          padding: const EdgeInsets.only(bottom: MkaSpace.s),
+                          child: Text(v.notes!, style: t.bodyMedium),
+                        ),
+                  ],
+                ),
               const SizedBox(height: MkaSpace.m),
               Text(l.quranSourceNote, textAlign: TextAlign.center, style: t.bodySmall),
+              if (book.translationSource != null)
+                Text('${l.meaning}: ${book.translationSource!.creditLines}',
+                    textAlign: TextAlign.center, textDirection: TextDirection.ltr, style: t.bodySmall),
             ]),
           ),
         );

@@ -26,9 +26,11 @@ class Dua implements Reviewable {
     required this.count,
     required this.quranic,
     required this.source,
-    required this.sourceAr,
-    required this.sourceEn,
+    this.sourceAr,
+    this.sourceEn,
     required this.review,
+    this.audio,
+    this.audioSource,
   });
   final String id;
   final String cat;
@@ -43,9 +45,13 @@ class Dua implements Reviewable {
   final bool quranic;
   final SourceRef source;
 
-  /// The full passage the dua was taken from, shown so reviewers can check it.
-  final String sourceAr;
-  final String sourceEn;
+  /// The full passage, where the source prints more than the words to say.
+  final String? sourceAr;
+  final String? sourceEn;
+
+  /// Asset path (below `assets/`) of the reading of this dua, if there is one.
+  final String? audio;
+  final SourceRef? audioSource;
   @override
   final Review review;
 
@@ -62,9 +68,11 @@ class Dua implements Reviewable {
         count: j['count'] as int? ?? 1,
         quranic: j['quranic'] as bool? ?? false,
         source: SourceRef.fromJson(j['source'] as Map<String, dynamic>),
-        sourceAr: (j['source_text'] as Map)['ar'] as String,
-        sourceEn: (j['source_text'] as Map)['en'] as String,
+        sourceAr: (j['source_text'] as Map?)?['ar'] as String?,
+        sourceEn: (j['source_text'] as Map?)?['en'] as String?,
         review: Review.fromJson(j['review'] as Map<String, dynamic>?),
+        audio: j['audio'] as String?,
+        audioSource: j['audio_source'] == null ? null : SourceRef.fromJson(j['audio_source'] as Map<String, dynamic>),
       );
 }
 
